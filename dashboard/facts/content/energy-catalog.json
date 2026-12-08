@@ -16,7 +16,7 @@
       ],
       "variants": [
         "Der Solarstrom von {when} würde für rund {duration} an einer Nähmaschine reichen.",
-        "Mit der Energie vom Dach liesse sich rund {duration} nähen."
+        "Mit der Energie vom Dach liesse sich rund {duration} nähen. Da darf das Projekt etwas grösser sein."
       ]
     },
     {
@@ -31,7 +31,7 @@
         "N05"
       ],
       "variants": [
-        "Genug Solarstrom für rund {duration} Staubsaugen.",
+        "Mit der Solarernte könnte ein Staubsauger rund {duration} am Stück saugen.",
         "Ein Staubsauger könnte mit der Solarernte von {when} rund {duration} laufen."
       ]
     },
@@ -60,7 +60,7 @@
       "legacy_ids": [],
       "variants": [
         "Mit der Solarernte von {when} liesse sich rund {duration} bügeln.",
-        "Genug Strom für einen Bügelmarathon von rund {duration}."
+        "Ein Bügelmarathon von rund {duration} wäre mit dem Strom vom Dach möglich."
       ]
     },
     {
@@ -112,7 +112,7 @@
       "legacy_ids": [],
       "variants": [
         "Mit der Solarernte von {when} liessen sich rund {count} Tumblerladungen trocknen.",
-        "Genug Sonnenenergie, um rund {count} Mal Wäsche zu trocknen."
+        "Rund {count} Mal könnte man mit der Energie vom Dach Wäsche trocknen."
       ],
       "singular_variants": [
         "Mit der Solarernte von {when} liesse sich rund {count} Tumblerladung trocknen.",
@@ -164,7 +164,7 @@
       "legacy_ids": [],
       "variants": [
         "Eine Heizdecke könnte mit der Solarernte von {when} rund {duration} wärmen.",
-        "Genug Sonnenenergie für rund {duration} unter einer warmen Heizdecke."
+        "Unter einer Heizdecke könnte man sich mit der Solarernte rund {duration} lang wärmen."
       ]
     },
     {
@@ -218,7 +218,7 @@
       ],
       "variants": [
         "Mit der Energie vom Dach liessen sich rund {count} Scheiben Toast rösten.",
-        "Genug Solarstrom für rund {count} Scheiben knusprigen Toast."
+        "Das Dach hat {when} Strom für rund {count} knusprige Toastscheiben geliefert."
       ],
       "singular_variants": [
         "Mit der Energie vom Dach liesse sich rund {count} Scheibe Toast rösten.",
@@ -275,12 +275,12 @@
       "basis": "Illustrativer Energiebedarf: 1 kWh pro Einheit",
       "legacy_ids": [],
       "variants": [
-        "Mit der Solarernte von {when} könnte der Pizzaofen rund {count} Backrunden absolvieren.",
-        "Genug Energie für rund {count} Runden Pizza aus dem Backofen."
+        "Mit der Solarernte von {when} könnte der Backofen rund {count} Runden Pizza backen.",
+        "Rund {count} Backrunden Pizza wären mit dem Strom vom Dach möglich."
       ],
       "singular_variants": [
-        "Mit der Solarernte von {when} könnte der Pizzaofen rund {count} Backrunde absolvieren.",
-        "Genug Energie für ungefähr eine Runde Pizza aus dem Backofen."
+        "Mit der Solarernte von {when} könnte der Backofen etwa eine Runde Pizza backen.",
+        "Eine Runde Pizza aus dem Backofen wäre mit dem Strom vom Dach möglich."
       ]
     },
     {
@@ -308,7 +308,7 @@
       "legacy_ids": [],
       "variants": [
         "Mit der Energie vom Dach könnte ein Küchenmixer rund {duration} mixen.",
-        "Genug Solarstrom für rund {duration} mit laufendem Küchenmixer."
+        "Der Küchenmixer hätte mit der Solarernte rund {duration} zu tun."
       ]
     },
     {
@@ -322,7 +322,7 @@
       "legacy_ids": [],
       "variants": [
         "Waffelmarathon: Mit dem Solarstrom von {when} könnte ein Waffeleisen rund {duration} heizen.",
-        "Genug Energie für rund {duration} an einem heissen Waffeleisen."
+        "Rund {duration} könnte ein Waffeleisen mit der Energie vom Dach heizen."
       ]
     },
     {
@@ -396,7 +396,7 @@
       ],
       "variants": [
         "Ein Laptop könnte mit der Solarernte von {when} rund {duration} laufen.",
-        "Genug Energie vom Dach für rund {duration} Arbeit am Laptop."
+        "Die Solarernte würde für rund {duration} Betrieb eines Laptops ausreichen."
       ]
     },
     {
@@ -424,7 +424,7 @@
       "legacy_ids": [],
       "variants": [
         "Mit der Solarernte von {when} könnte ein Gaming-PC rund {duration} laufen.",
-        "Genug Strom vom Dach für rund {duration} am Gaming-PC."
+        "Ein Gaming-PC hätte mit dem Strom vom Dach rund {duration} Betriebszeit."
       ]
     },
     {
@@ -490,7 +490,7 @@
       ],
       "variants": [
         "Ein Büro-PC könnte mit dem Strom vom Dach rund {duration} laufen.",
-        "Genug Solarenergie für rund {duration} Betrieb eines Bürocomputers."
+        "Rund {duration} könnte ein Bürocomputer mit der Solarernte arbeiten."
       ]
     },
     {
@@ -506,7 +506,7 @@
       ],
       "variants": [
         "Ein Radio könnte mit der Solarernte von {when} rund {duration} spielen.",
-        "Genug Energie für rund {duration} Musik aus dem Radio."
+        "Rund {duration} Musik aus dem Radio, angetrieben von der Energie des Dachs."
       ]
     },
     {
@@ -536,7 +536,7 @@
       "legacy_ids": [],
       "variants": [
         "Eine Lavalampe könnte mit der Energie vom Dach rund {duration} blubbern.",
-        "Genug Sonnenenergie für rund {duration} Licht aus einer Lavalampe."
+        "Mit dem Solarstrom von {when} könnte eine Lavalampe rund {duration} leuchten."
       ]
     },
     {
@@ -550,7 +550,7 @@
       "legacy_ids": [],
       "variants": [
         "Ein Flipperautomat könnte mit der Solarernte von {when} rund {duration} laufen.",
-        "Genug Solarstrom für rund {duration} Flipperspass."
+        "Mit dem Solarstrom von {when} wäre ein Flipper rund {duration} spielbereit."
       ]
     },
     {
@@ -564,7 +564,7 @@
       "legacy_ids": [],
       "variants": [
         "Mit dem Strom vom Dach könnte ein Arcade-Automat rund {duration} laufen.",
-        "Die Solarernte von {when} reicht für rund {duration} am Spielautomaten."
+        "Rund {duration} könnte ein Spielautomat mit der Solarernte in Betrieb sein."
       ]
     },
     {
@@ -580,7 +580,7 @@
       ],
       "variants": [
         "Mit der Solarernte könnte ein Beamer rund {duration} lang Filme zeigen.",
-        "Genug Energie vom Dach für rund {duration} Kino auf der Leinwand."
+        "Mit der Energie vom Dach wären rund {duration} Kino auf der Leinwand möglich."
       ]
     },
     {
@@ -608,7 +608,7 @@
       "legacy_ids": [],
       "variants": [
         "Mit der Solarernte von {when} könnte eine Lampe den Spieltisch rund {duration} beleuchten.",
-        "Genug Strom für rund {duration} Licht am Spieltisch."
+        "Rund {duration} Licht für einen Spielabend wären mit der Solarernte möglich."
       ]
     },
     {
@@ -636,7 +636,7 @@
       "legacy_ids": [],
       "variants": [
         "Ein E-Piano könnte mit dem Solarstrom von {when} rund {duration} eingeschaltet bleiben.",
-        "Genug Sonnenenergie für rund {duration} am E-Piano."
+        "Mit der Energie vom Dach könnte man rund {duration} am E-Piano spielen."
       ]
     },
     {
@@ -650,7 +650,7 @@
       "legacy_ids": [],
       "variants": [
         "Ein 3D-Drucker könnte mit der Solarernte von {when} rund {duration} drucken.",
-        "Genug Strom vom Dach für rund {duration} am 3D-Drucker."
+        "Mit dem Strom vom Dach wäre ein 3D-Drucker rund {duration} beschäftigt."
       ]
     },
     {
@@ -666,7 +666,7 @@
       ],
       "variants": [
         "Mit der Energie vom Dach könnte eine Schulglocke rund {duration} läuten.",
-        "Genug Solarstrom für rund {duration} Dauerläuten. Die Pause dürfte etwas lang werden."
+        "Die Schulglocke könnte mit der Solarernte rund {duration} am Stück läuten. Zum Glück tut sie das nicht."
       ]
     },
     {
@@ -680,7 +680,7 @@
       "legacy_ids": [],
       "variants": [
         "Eine kleine Aquarienpumpe könnte mit der Solarernte von {when} rund {duration} blubbern.",
-        "Genug Strom vom Dach für rund {duration} Betrieb einer Aquarienpumpe."
+        "Mit der Energie vom Dach könnte eine kleine Aquarienpumpe rund {duration} Wasser bewegen."
       ]
     },
     {
@@ -710,7 +710,7 @@
       ],
       "variants": [
         "Eine LED-Lampe könnte mit der Solarernte von {when} rund {duration} leuchten.",
-        "Genug Sonnenenergie für rund {duration} Licht aus einer LED-Lampe."
+        "Rund {duration} Licht könnte eine LED-Lampe aus der Solarernte machen."
       ]
     },
     {
@@ -742,7 +742,7 @@
       ],
       "variants": [
         "Ein Mikroskop könnte mit dem Solarstrom von {when} rund {duration} betrieben werden.",
-        "Genug Energie vom Dach für rund {duration} mit eingeschaltetem Mikroskop."
+        "Mit der Energie vom Dach könnte ein Mikroskop rund {duration} eingeschaltet bleiben."
       ]
     },
     {
@@ -788,7 +788,7 @@
       "legacy_ids": [],
       "variants": [
         "Mit der Solarernte von {when} käme ein E-Trottinett rund {km} km weit.",
-        "Genug Strom vom Dach für rund {km} km auf dem E-Trottinett."
+        "Die Solarernte würde für eine Fahrt von rund {km} km auf dem E-Trottinett reichen."
       ]
     },
     {
@@ -816,7 +816,7 @@
       "legacy_ids": [],
       "variants": [
         "Ein Elektrobus könnte mit der Solarernte von {when} rund {km} km fahren.",
-        "Genug Solarstrom für rund {km} km Fahrt in einem Elektrobus."
+        "Mit dem Strom vom Dach läge die rechnerische Reichweite eines Elektrobusses bei rund {km} km."
       ]
     },
     {
@@ -1006,7 +1006,7 @@
       "legacy_ids": [],
       "variants": [
         "Eine LED-Strassenlampe könnte mit der Solarernte von {when} rund {duration} leuchten.",
-        "Genug Strom vom Dach für rund {duration} Licht an einer LED-Strassenlampe."
+        "Mit der Energie vom Dach könnte eine LED-Strassenlampe rund {duration} brennen."
       ]
     },
     {
@@ -1034,7 +1034,7 @@
       "legacy_ids": [],
       "variants": [
         "Eine elektrische Zahnbürste könnte mit der Energie vom Dach rund {duration} am Stück laufen.",
-        "Genug Solarstrom für rund {duration} Zähneputzen mit einer elektrischen Zahnbürste."
+        "Rechnerisch wäre mit der Solarernte rund {duration} elektrisches Zähneputzen möglich."
       ]
     },
     {
@@ -1048,7 +1048,7 @@
       "legacy_ids": [],
       "variants": [
         "Mit dem Solarstrom von {when} könnte eine Gebläsefigur rund {duration} tanzen.",
-        "Genug Energie vom Dach für rund {duration} tanzende Gebläsefigur."
+        "Eine Gebläsefigur könnte mit der Energie vom Dach rund {duration} lang herumtanzen."
       ]
     },
     {
@@ -1062,7 +1062,7 @@
       "legacy_ids": [],
       "variants": [
         "In einer elektrischen Schneekugel könnte es mit der Solarernte rund {duration} schneien.",
-        "Genug Solarstrom für rund {duration} künstlichen Schneefall in einer Schneekugel."
+        "Die Solarernte könnte in einer elektrischen Schneekugel rund {duration} künstlichen Schneefall erzeugen."
       ]
     },
     {
@@ -1090,7 +1090,7 @@
       "legacy_ids": [],
       "variants": [
         "Mit der Solarernte von {when} könnte ein kleiner Heizlüfter rund {duration} heizen.",
-        "Genug Sonnenenergie für rund {duration} Wärme aus einem kleinen Heizlüfter."
+        "Mit dem Strom vom Dach wäre ein kleiner Heizlüfter rund {duration} im Einsatz."
       ]
     },
     {
@@ -1104,7 +1104,7 @@
       "legacy_ids": [],
       "variants": [
         "Ein Liftmotor könnte mit der Solarernte von {when} rund {duration} unter Last laufen.",
-        "Genug Solarstrom für rund {duration} Motorlaufzeit eines kleinen Lifts."
+        "Die Solarernte würde für rund {duration} Betrieb eines kleinen Liftmotors reichen."
       ]
     },
     {
@@ -1118,7 +1118,7 @@
       "legacy_ids": [],
       "variants": [
         "Ein Mähroboter könnte mit der Solarernte von {when} rund {duration} den Rasen mähen.",
-        "Genug Energie vom Dach für rund {duration} mit einem laufenden Mähroboter."
+        "Rund {duration} könnte ein Mähroboter mit dem Strom vom Dach seine Runden drehen."
       ]
     },
     {
@@ -1182,7 +1182,7 @@
       "legacy_ids": [],
       "variants": [
         "Eine kleine Drohne könnte mit der Solarernte von {when} rechnerisch rund {duration} fliegen.",
-        "Genug Energie vom Dach für theoretisch rund {duration} Flugzeit einer kleinen Drohne."
+        "Die Solarernte entspricht theoretisch rund {duration} Flugzeit einer kleinen Drohne."
       ]
     },
     {
@@ -1195,8 +1195,8 @@
       "basis": "Reference: nominal Fronius Reserva storage capacity approximately 15.8 kWh; energy equivalence only; not actual charge cycles or usable capacity.",
       "legacy_ids": [],
       "variants": [
-        "Der Solarstrom von {when} entspricht rund {quantity} Füllungen unserer Hausbatterie.",
-        "Die Solarernte entspricht energetisch rund {quantity} Batteriefüllungen."
+        "Der Solarstrom von {when} entspricht energetisch rund {quantity} Füllungen unserer Hausbatterie.",
+        "Die Solarernte entspricht rund {quantity} Batteriefüllungen gemessen an der Nennkapazität."
       ]
     }
   ],
