@@ -1,0 +1,1589 @@
+{
+  "date": "2026-12-11",
+  "original_head": "ed79911f648b0647b9db60325c42ea7ebffc3ed0",
+  "base_main": "542a6585436f67ae2a1bee1d45098e6fea72cde5",
+  "original": {
+    "renderer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+    "fontconfig_arial": "LiberationSans-Regular.ttf: \"Liberation Sans\" \"Regular\"",
+    "cases": 3788,
+    "templates": 190,
+    "contexts": [
+      "heute",
+      "gestern"
+    ],
+    "layout_failures": 0,
+    "templates_missing_context": 100,
+    "maximum_measured_width_px": 457.595,
+    "maximum_estimated_width_px": 489.75,
+    "width_limit_px": 510,
+    "physical_story_box": {
+      "left": 255,
+      "right": 785,
+      "top": 325,
+      "bottom": 395
+    },
+    "measurement": "Actual SVG glyph bounding boxes in Inkscape; original text nodes from render_dashboard",
+    "hardware_tested": false,
+    "left_glyph_overhang_tolerance_px": 0.5
+  },
+  "reviewed": {
+    "renderer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+    "fontconfig_arial": "LiberationSans-Regular.ttf: \"Liberation Sans\" \"Regular\"",
+    "cases": 3788,
+    "templates": 190,
+    "contexts": [
+      "heute",
+      "gestern"
+    ],
+    "layout_failures": 0,
+    "templates_missing_context": 0,
+    "maximum_measured_width_px": 445.166,
+    "maximum_estimated_width_px": 489.25,
+    "width_limit_px": 510,
+    "left_glyph_overhang_tolerance_px": 0.5,
+    "physical_story_box": {
+      "left": 255,
+      "right": 785,
+      "top": 325,
+      "bottom": 395
+    },
+    "measurement": "Actual SVG glyph bounding boxes in Inkscape; original text nodes from render_dashboard",
+    "hardware_tested": false
+  },
+  "test_suite": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "baseline_tests": 226,
+    "baseline_failures": 1,
+    "reviewed_tests": 233,
+    "reviewed_failures": 0,
+    "reviewed_errors": 0,
+    "exit_code": 0
+  },
+  "chromium_attempt": {
+    "executed": false,
+    "reason": "Installed wrapper referenced missing browser binary; normal Playwright download returned HTTP 403."
+  },
+  "physical_e1002_tested": false,
+  "per_template": [
+    {
+      "concept_id": "sewing_machine",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 24,
+      "maximum_measured_width_px": 296.719,
+      "maximum_estimated_width_px": 322.75
+    },
+    {
+      "concept_id": "sewing_machine",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 24,
+      "maximum_measured_width_px": 299.568,
+      "maximum_estimated_width_px": 329.0
+    },
+    {
+      "concept_id": "vacuum",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 284.048,
+      "maximum_estimated_width_px": 303.25
+    },
+    {
+      "concept_id": "vacuum",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 284.824,
+      "maximum_estimated_width_px": 316.0
+    },
+    {
+      "concept_id": "hair_dryer",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 254.524,
+      "maximum_estimated_width_px": 285.75
+    },
+    {
+      "concept_id": "hair_dryer",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 433.213,
+      "maximum_estimated_width_px": 476.75
+    },
+    {
+      "concept_id": "iron",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 445.166,
+      "maximum_estimated_width_px": 487.0
+    },
+    {
+      "concept_id": "iron",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 303.289,
+      "maximum_estimated_width_px": 334.0
+    },
+    {
+      "concept_id": "washing_machine",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 14,
+      "maximum_measured_width_px": 441.27,
+      "maximum_estimated_width_px": 488.25
+    },
+    {
+      "concept_id": "washing_machine",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 14,
+      "maximum_measured_width_px": 309.873,
+      "maximum_estimated_width_px": 320.0
+    },
+    {
+      "concept_id": "washing_machine",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 441.262,
+      "maximum_estimated_width_px": 487.0
+    },
+    {
+      "concept_id": "washing_machine",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 242.388,
+      "maximum_estimated_width_px": 270.0
+    },
+    {
+      "concept_id": "dishwasher",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 12,
+      "maximum_measured_width_px": 261.936,
+      "maximum_estimated_width_px": 285.5
+    },
+    {
+      "concept_id": "dishwasher",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 12,
+      "maximum_measured_width_px": 286.194,
+      "maximum_estimated_width_px": 312.25
+    },
+    {
+      "concept_id": "dishwasher",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 284.802,
+      "maximum_estimated_width_px": 325.75
+    },
+    {
+      "concept_id": "dishwasher",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 257.271,
+      "maximum_estimated_width_px": 283.5
+    },
+    {
+      "concept_id": "dryer",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 12,
+      "maximum_measured_width_px": 274.219,
+      "maximum_estimated_width_px": 293.5
+    },
+    {
+      "concept_id": "dryer",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 12,
+      "maximum_measured_width_px": 287.651,
+      "maximum_estimated_width_px": 316.25
+    },
+    {
+      "concept_id": "dryer",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 262.529,
+      "maximum_estimated_width_px": 283.5
+    },
+    {
+      "concept_id": "dryer",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 283.381,
+      "maximum_estimated_width_px": 316.25
+    },
+    {
+      "concept_id": "fridge",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 14,
+      "maximum_measured_width_px": 281.213,
+      "maximum_estimated_width_px": 309.5
+    },
+    {
+      "concept_id": "fridge",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 14,
+      "maximum_measured_width_px": 266.301,
+      "maximum_estimated_width_px": 295.0
+    },
+    {
+      "concept_id": "fridge",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 281.213,
+      "maximum_estimated_width_px": 309.5
+    },
+    {
+      "concept_id": "fridge",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 292.31,
+      "maximum_estimated_width_px": 317.5
+    },
+    {
+      "concept_id": "fan",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 24,
+      "maximum_measured_width_px": 294.58,
+      "maximum_estimated_width_px": 329.75
+    },
+    {
+      "concept_id": "fan",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 24,
+      "maximum_measured_width_px": 262.119,
+      "maximum_estimated_width_px": 290.5
+    },
+    {
+      "concept_id": "electric_blanket",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 24,
+      "maximum_measured_width_px": 274.915,
+      "maximum_estimated_width_px": 303.75
+    },
+    {
+      "concept_id": "electric_blanket",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 24,
+      "maximum_measured_width_px": 276.731,
+      "maximum_estimated_width_px": 297.0
+    },
+    {
+      "concept_id": "espresso",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 317.344,
+      "maximum_estimated_width_px": 354.0
+    },
+    {
+      "concept_id": "espresso",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 250.422,
+      "maximum_estimated_width_px": 278.5
+    },
+    {
+      "concept_id": "espresso",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 430.979,
+      "maximum_estimated_width_px": 478.0
+    },
+    {
+      "concept_id": "espresso",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 253.198,
+      "maximum_estimated_width_px": 278.0
+    },
+    {
+      "concept_id": "kettle",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 16,
+      "maximum_measured_width_px": 302.241,
+      "maximum_estimated_width_px": 324.75
+    },
+    {
+      "concept_id": "kettle",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 16,
+      "maximum_measured_width_px": 278.408,
+      "maximum_estimated_width_px": 309.75
+    },
+    {
+      "concept_id": "kettle",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 287.578,
+      "maximum_estimated_width_px": 310.75
+    },
+    {
+      "concept_id": "kettle",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 278.408,
+      "maximum_estimated_width_px": 309.75
+    },
+    {
+      "concept_id": "toast",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 256.436,
+      "maximum_estimated_width_px": 280.5
+    },
+    {
+      "concept_id": "toast",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 265.459,
+      "maximum_estimated_width_px": 291.25
+    },
+    {
+      "concept_id": "toast",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 242.388,
+      "maximum_estimated_width_px": 270.0
+    },
+    {
+      "concept_id": "toast",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 248.708,
+      "maximum_estimated_width_px": 277.75
+    },
+    {
+      "concept_id": "raclette",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 16,
+      "maximum_measured_width_px": 255.322,
+      "maximum_estimated_width_px": 285.5
+    },
+    {
+      "concept_id": "raclette",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 16,
+      "maximum_measured_width_px": 282.114,
+      "maximum_estimated_width_px": 315.75
+    },
+    {
+      "concept_id": "raclette",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 228.962,
+      "maximum_estimated_width_px": 263.0
+    },
+    {
+      "concept_id": "raclette",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 272.922,
+      "maximum_estimated_width_px": 301.75
+    },
+    {
+      "concept_id": "soup",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 16,
+      "maximum_measured_width_px": 292.075,
+      "maximum_estimated_width_px": 318.25
+    },
+    {
+      "concept_id": "soup",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 16,
+      "maximum_measured_width_px": 297.173,
+      "maximum_estimated_width_px": 316.0
+    },
+    {
+      "concept_id": "soup",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 277.551,
+      "maximum_estimated_width_px": 304.5
+    },
+    {
+      "concept_id": "soup",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 248.071,
+      "maximum_estimated_width_px": 274.5
+    },
+    {
+      "concept_id": "oven_pizza",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 12,
+      "maximum_measured_width_px": 275.662,
+      "maximum_estimated_width_px": 291.25
+    },
+    {
+      "concept_id": "oven_pizza",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 12,
+      "maximum_measured_width_px": 259.424,
+      "maximum_estimated_width_px": 290.75
+    },
+    {
+      "concept_id": "oven_pizza",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 268.147,
+      "maximum_estimated_width_px": 285.5
+    },
+    {
+      "concept_id": "oven_pizza",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 235.627,
+      "maximum_estimated_width_px": 262.5
+    },
+    {
+      "concept_id": "popcorn_machine",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 321.504,
+      "maximum_estimated_width_px": 350.0
+    },
+    {
+      "concept_id": "popcorn_machine",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 340.73,
+      "maximum_estimated_width_px": 364.25
+    },
+    {
+      "concept_id": "mixer",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 277.324,
+      "maximum_estimated_width_px": 296.75
+    },
+    {
+      "concept_id": "mixer",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 288.127,
+      "maximum_estimated_width_px": 322.25
+    },
+    {
+      "concept_id": "waffle_iron",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 28,
+      "maximum_measured_width_px": 324.924,
+      "maximum_estimated_width_px": 362.5
+    },
+    {
+      "concept_id": "waffle_iron",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 28,
+      "maximum_measured_width_px": 269.656,
+      "maximum_estimated_width_px": 295.25
+    },
+    {
+      "concept_id": "ice_cubes",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 281.697,
+      "maximum_estimated_width_px": 310.25
+    },
+    {
+      "concept_id": "ice_cubes",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 245.215,
+      "maximum_estimated_width_px": 279.0
+    },
+    {
+      "concept_id": "ice_cubes",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 272.922,
+      "maximum_estimated_width_px": 301.75
+    },
+    {
+      "concept_id": "ice_cubes",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 312.151,
+      "maximum_estimated_width_px": 352.5
+    },
+    {
+      "concept_id": "phone_charge",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 439.314,
+      "maximum_estimated_width_px": 489.25
+    },
+    {
+      "concept_id": "phone_charge",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 302.41,
+      "maximum_estimated_width_px": 332.25
+    },
+    {
+      "concept_id": "phone_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 260.669,
+      "maximum_estimated_width_px": 285.5
+    },
+    {
+      "concept_id": "phone_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 299.802,
+      "maximum_estimated_width_px": 330.25
+    },
+    {
+      "concept_id": "tablet_charge",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 262.28,
+      "maximum_estimated_width_px": 283.0
+    },
+    {
+      "concept_id": "tablet_charge",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 244.153,
+      "maximum_estimated_width_px": 279.0
+    },
+    {
+      "concept_id": "tablet_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 253.198,
+      "maximum_estimated_width_px": 278.0
+    },
+    {
+      "concept_id": "tablet_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 240.806,
+      "maximum_estimated_width_px": 271.0
+    },
+    {
+      "concept_id": "laptop",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 24,
+      "maximum_measured_width_px": 435.754,
+      "maximum_estimated_width_px": 482.75
+    },
+    {
+      "concept_id": "laptop",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 24,
+      "maximum_measured_width_px": 301.743,
+      "maximum_estimated_width_px": 332.75
+    },
+    {
+      "concept_id": "wifi_router",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 300.381,
+      "maximum_estimated_width_px": 334.75
+    },
+    {
+      "concept_id": "wifi_router",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 442.654,
+      "maximum_estimated_width_px": 487.25
+    },
+    {
+      "concept_id": "gaming_pc",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 268.997,
+      "maximum_estimated_width_px": 289.0
+    },
+    {
+      "concept_id": "gaming_pc",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 282.927,
+      "maximum_estimated_width_px": 310.75
+    },
+    {
+      "concept_id": "small_computer",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 330.652,
+      "maximum_estimated_width_px": 360.75
+    },
+    {
+      "concept_id": "small_computer",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 298.74,
+      "maximum_estimated_width_px": 327.0
+    },
+    {
+      "concept_id": "ereader_charge",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 292.837,
+      "maximum_estimated_width_px": 316.25
+    },
+    {
+      "concept_id": "ereader_charge",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 286.721,
+      "maximum_estimated_width_px": 309.75
+    },
+    {
+      "concept_id": "ereader_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 289.849,
+      "maximum_estimated_width_px": 309.75
+    },
+    {
+      "concept_id": "ereader_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 267.532,
+      "maximum_estimated_width_px": 288.75
+    },
+    {
+      "concept_id": "powerbank_charge",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 440.984,
+      "maximum_estimated_width_px": 488.25
+    },
+    {
+      "concept_id": "powerbank_charge",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 277.551,
+      "maximum_estimated_width_px": 301.75
+    },
+    {
+      "concept_id": "powerbank_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 253.997,
+      "maximum_estimated_width_px": 285.5
+    },
+    {
+      "concept_id": "powerbank_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 272.922,
+      "maximum_estimated_width_px": 301.75
+    },
+    {
+      "concept_id": "pc_workstation",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 26,
+      "maximum_measured_width_px": 264.543,
+      "maximum_estimated_width_px": 298.25
+    },
+    {
+      "concept_id": "pc_workstation",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 26,
+      "maximum_measured_width_px": 287.051,
+      "maximum_estimated_width_px": 314.75
+    },
+    {
+      "concept_id": "radio",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 440.999,
+      "maximum_estimated_width_px": 484.0
+    },
+    {
+      "concept_id": "radio",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 267.297,
+      "maximum_estimated_width_px": 287.25
+    },
+    {
+      "concept_id": "disco_ball",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 24,
+      "maximum_measured_width_px": 261.475,
+      "maximum_estimated_width_px": 290.0
+    },
+    {
+      "concept_id": "disco_ball",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 24,
+      "maximum_measured_width_px": 274.233,
+      "maximum_estimated_width_px": 291.25
+    },
+    {
+      "concept_id": "lava_lamp",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 278.708,
+      "maximum_estimated_width_px": 307.25
+    },
+    {
+      "concept_id": "lava_lamp",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 284.041,
+      "maximum_estimated_width_px": 301.75
+    },
+    {
+      "concept_id": "pinball",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 305.676,
+      "maximum_estimated_width_px": 335.5
+    },
+    {
+      "concept_id": "pinball",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 263.994,
+      "maximum_estimated_width_px": 288.25
+    },
+    {
+      "concept_id": "arcade",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 285.688,
+      "maximum_estimated_width_px": 315.25
+    },
+    {
+      "concept_id": "arcade",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 304.695,
+      "maximum_estimated_width_px": 333.0
+    },
+    {
+      "concept_id": "projector",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 290.911,
+      "maximum_estimated_width_px": 309.0
+    },
+    {
+      "concept_id": "projector",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 285.586,
+      "maximum_estimated_width_px": 316.25
+    },
+    {
+      "concept_id": "model_railway",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 328.784,
+      "maximum_estimated_width_px": 357.25
+    },
+    {
+      "concept_id": "model_railway",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 295.708,
+      "maximum_estimated_width_px": 315.75
+    },
+    {
+      "concept_id": "game_table",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 337.646,
+      "maximum_estimated_width_px": 360.75
+    },
+    {
+      "concept_id": "game_table",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 262.317,
+      "maximum_estimated_width_px": 283.25
+    },
+    {
+      "concept_id": "console_tv",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 340.137,
+      "maximum_estimated_width_px": 369.0
+    },
+    {
+      "concept_id": "console_tv",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 290.317,
+      "maximum_estimated_width_px": 318.75
+    },
+    {
+      "concept_id": "electric_piano",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 312.4,
+      "maximum_estimated_width_px": 340.25
+    },
+    {
+      "concept_id": "electric_piano",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 440.918,
+      "maximum_estimated_width_px": 489.25
+    },
+    {
+      "concept_id": "3d_printer",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 273.691,
+      "maximum_estimated_width_px": 308.75
+    },
+    {
+      "concept_id": "3d_printer",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 284.429,
+      "maximum_estimated_width_px": 312.25
+    },
+    {
+      "concept_id": "school_bell",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 24,
+      "maximum_measured_width_px": 279.866,
+      "maximum_estimated_width_px": 301.25
+    },
+    {
+      "concept_id": "school_bell",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 24,
+      "maximum_measured_width_px": 290.076,
+      "maximum_estimated_width_px": 312.25
+    },
+    {
+      "concept_id": "aquarium_pump",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 317.314,
+      "maximum_estimated_width_px": 348.75
+    },
+    {
+      "concept_id": "aquarium_pump",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 288.289,
+      "maximum_estimated_width_px": 313.0
+    },
+    {
+      "concept_id": "fairy_lights",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 336.782,
+      "maximum_estimated_width_px": 370.5
+    },
+    {
+      "concept_id": "fairy_lights",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 298.879,
+      "maximum_estimated_width_px": 332.25
+    },
+    {
+      "concept_id": "led",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 284.919,
+      "maximum_estimated_width_px": 316.0
+    },
+    {
+      "concept_id": "led",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 303.765,
+      "maximum_estimated_width_px": 323.75
+    },
+    {
+      "concept_id": "museum_spot",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 344.268,
+      "maximum_estimated_width_px": 371.0
+    },
+    {
+      "concept_id": "museum_spot",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 320.479,
+      "maximum_estimated_width_px": 348.75
+    },
+    {
+      "concept_id": "microscope",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 303.809,
+      "maximum_estimated_width_px": 332.5
+    },
+    {
+      "concept_id": "microscope",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 256.941,
+      "maximum_estimated_width_px": 281.5
+    },
+    {
+      "concept_id": "ebike",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 278.115,
+      "maximum_estimated_width_px": 303.25
+    },
+    {
+      "concept_id": "ebike",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 325.95,
+      "maximum_estimated_width_px": 352.75
+    },
+    {
+      "concept_id": "electric_car",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 286.113,
+      "maximum_estimated_width_px": 305.25
+    },
+    {
+      "concept_id": "electric_car",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 285.85,
+      "maximum_estimated_width_px": 311.25
+    },
+    {
+      "concept_id": "escooter",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 240.718,
+      "maximum_estimated_width_px": 271.5
+    },
+    {
+      "concept_id": "escooter",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 299.099,
+      "maximum_estimated_width_px": 338.0
+    },
+    {
+      "concept_id": "cargo_bike",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 286.223,
+      "maximum_estimated_width_px": 315.0
+    },
+    {
+      "concept_id": "cargo_bike",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 300.491,
+      "maximum_estimated_width_px": 331.0
+    },
+    {
+      "concept_id": "electric_bus",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 14,
+      "maximum_measured_width_px": 271.436,
+      "maximum_estimated_width_px": 302.0
+    },
+    {
+      "concept_id": "electric_bus",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 14,
+      "maximum_measured_width_px": 269.81,
+      "maximum_estimated_width_px": 291.25
+    },
+    {
+      "concept_id": "tram",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 12,
+      "maximum_measured_width_px": 429.221,
+      "maximum_estimated_width_px": 469.75
+    },
+    {
+      "concept_id": "tram",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 12,
+      "maximum_measured_width_px": 253.125,
+      "maximum_estimated_width_px": 273.5
+    },
+    {
+      "concept_id": "lift_trip",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 422.6,
+      "maximum_estimated_width_px": 484.75
+    },
+    {
+      "concept_id": "lift_trip",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 277.324,
+      "maximum_estimated_width_px": 310.75
+    },
+    {
+      "concept_id": "lift_trip",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 236.873,
+      "maximum_estimated_width_px": 277.0
+    },
+    {
+      "concept_id": "lift_trip",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 253.96,
+      "maximum_estimated_width_px": 282.0
+    },
+    {
+      "concept_id": "cycling_generator",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 321.292,
+      "maximum_estimated_width_px": 347.25
+    },
+    {
+      "concept_id": "cycling_generator",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 323.408,
+      "maximum_estimated_width_px": 352.0
+    },
+    {
+      "concept_id": "water_warm",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 347.878,
+      "maximum_estimated_width_px": 387.5
+    },
+    {
+      "concept_id": "water_warm",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 326.616,
+      "maximum_estimated_width_px": 364.0
+    },
+    {
+      "concept_id": "ice_melt",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 305.83,
+      "maximum_estimated_width_px": 324.5
+    },
+    {
+      "concept_id": "ice_melt",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 341.426,
+      "maximum_estimated_width_px": 377.75
+    },
+    {
+      "concept_id": "lift_tonne",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 16,
+      "maximum_measured_width_px": 329.634,
+      "maximum_estimated_width_px": 358.25
+    },
+    {
+      "concept_id": "lift_tonne",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 16,
+      "maximum_measured_width_px": 313.455,
+      "maximum_estimated_width_px": 335.25
+    },
+    {
+      "concept_id": "lift_tonne",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 322.119,
+      "maximum_estimated_width_px": 342.75
+    },
+    {
+      "concept_id": "lift_tonne",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 299.465,
+      "maximum_estimated_width_px": 334.0
+    },
+    {
+      "concept_id": "pump_water",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 16,
+      "maximum_measured_width_px": 353.181,
+      "maximum_estimated_width_px": 368.75
+    },
+    {
+      "concept_id": "pump_water",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 16,
+      "maximum_measured_width_px": 344.883,
+      "maximum_estimated_width_px": 366.0
+    },
+    {
+      "concept_id": "goesgen",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 12,
+      "maximum_measured_width_px": 370.679,
+      "maximum_estimated_width_px": 400.5
+    },
+    {
+      "concept_id": "goesgen",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 12,
+      "maximum_measured_width_px": 395.515,
+      "maximum_estimated_width_px": 433.5
+    },
+    {
+      "concept_id": "lhc",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 12,
+      "maximum_measured_width_px": 411.738,
+      "maximum_estimated_width_px": 453.75
+    },
+    {
+      "concept_id": "lhc",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 12,
+      "maximum_measured_width_px": 412.456,
+      "maximum_estimated_width_px": 442.0
+    },
+    {
+      "concept_id": "wind_turbine",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 24,
+      "maximum_measured_width_px": 399.111,
+      "maximum_estimated_width_px": 427.25
+    },
+    {
+      "concept_id": "wind_turbine",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 24,
+      "maximum_measured_width_px": 340.869,
+      "maximum_estimated_width_px": 365.75
+    },
+    {
+      "concept_id": "old_lightbulb",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 26,
+      "maximum_measured_width_px": 333.157,
+      "maximum_estimated_width_px": 364.75
+    },
+    {
+      "concept_id": "old_lightbulb",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 26,
+      "maximum_measured_width_px": 358.015,
+      "maximum_estimated_width_px": 402.0
+    },
+    {
+      "concept_id": "streetlamp",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 24,
+      "maximum_measured_width_px": 334.014,
+      "maximum_estimated_width_px": 366.0
+    },
+    {
+      "concept_id": "streetlamp",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 24,
+      "maximum_measured_width_px": 323.167,
+      "maximum_estimated_width_px": 349.5
+    },
+    {
+      "concept_id": "traffic_signal",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 294.573,
+      "maximum_estimated_width_px": 315.25
+    },
+    {
+      "concept_id": "traffic_signal",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 297.319,
+      "maximum_estimated_width_px": 324.75
+    },
+    {
+      "concept_id": "electric_toothbrush",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 24,
+      "maximum_measured_width_px": 299.839,
+      "maximum_estimated_width_px": 332.0
+    },
+    {
+      "concept_id": "electric_toothbrush",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 24,
+      "maximum_measured_width_px": 298.777,
+      "maximum_estimated_width_px": 332.5
+    },
+    {
+      "concept_id": "air_dancer",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 28,
+      "maximum_measured_width_px": 284.033,
+      "maximum_estimated_width_px": 310.5
+    },
+    {
+      "concept_id": "air_dancer",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 28,
+      "maximum_measured_width_px": 289.929,
+      "maximum_estimated_width_px": 328.5
+    },
+    {
+      "concept_id": "snow_globe",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 352.405,
+      "maximum_estimated_width_px": 374.0
+    },
+    {
+      "concept_id": "snow_globe",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 353.84,
+      "maximum_estimated_width_px": 398.0
+    },
+    {
+      "concept_id": "clock",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 30,
+      "maximum_measured_width_px": 317.314,
+      "maximum_estimated_width_px": 348.75
+    },
+    {
+      "concept_id": "clock",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 30,
+      "maximum_measured_width_px": 284.004,
+      "maximum_estimated_width_px": 312.25
+    },
+    {
+      "concept_id": "electric_heater",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 28,
+      "maximum_measured_width_px": 277.888,
+      "maximum_estimated_width_px": 307.25
+    },
+    {
+      "concept_id": "electric_heater",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 28,
+      "maximum_measured_width_px": 282.18,
+      "maximum_estimated_width_px": 312.5
+    },
+    {
+      "concept_id": "elevator_motor",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 24,
+      "maximum_measured_width_px": 292.676,
+      "maximum_estimated_width_px": 324.5
+    },
+    {
+      "concept_id": "elevator_motor",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 24,
+      "maximum_measured_width_px": 345.586,
+      "maximum_estimated_width_px": 380.75
+    },
+    {
+      "concept_id": "robot_mower",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 24,
+      "maximum_measured_width_px": 314.634,
+      "maximum_estimated_width_px": 341.5
+    },
+    {
+      "concept_id": "robot_mower",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 24,
+      "maximum_measured_width_px": 340.979,
+      "maximum_estimated_width_px": 369.5
+    },
+    {
+      "concept_id": "chocolate_energy",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 14,
+      "maximum_measured_width_px": 278.65,
+      "maximum_estimated_width_px": 298.0
+    },
+    {
+      "concept_id": "chocolate_energy",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 14,
+      "maximum_measured_width_px": 292.881,
+      "maximum_estimated_width_px": 321.25
+    },
+    {
+      "concept_id": "sprint_car",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 18,
+      "maximum_measured_width_px": 349.036,
+      "maximum_estimated_width_px": 383.5
+    },
+    {
+      "concept_id": "sprint_car",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 18,
+      "maximum_measured_width_px": 367.471,
+      "maximum_estimated_width_px": 395.0
+    },
+    {
+      "concept_id": "sprint_car",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 341.521,
+      "maximum_estimated_width_px": 375.75
+    },
+    {
+      "concept_id": "sprint_car",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 336.885,
+      "maximum_estimated_width_px": 364.0
+    },
+    {
+      "concept_id": "lift_person_alps",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 14,
+      "maximum_measured_width_px": 356.506,
+      "maximum_estimated_width_px": 389.5
+    },
+    {
+      "concept_id": "lift_person_alps",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 14,
+      "maximum_measured_width_px": 326.023,
+      "maximum_estimated_width_px": 345.0
+    },
+    {
+      "concept_id": "lift_person_alps",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "cases": 8,
+      "maximum_measured_width_px": 352.17,
+      "maximum_estimated_width_px": 389.5
+    },
+    {
+      "concept_id": "lift_person_alps",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "cases": 8,
+      "maximum_measured_width_px": 331.978,
+      "maximum_estimated_width_px": 370.0
+    },
+    {
+      "concept_id": "drone",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 26,
+      "maximum_measured_width_px": 326.294,
+      "maximum_estimated_width_px": 354.5
+    },
+    {
+      "concept_id": "drone",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 26,
+      "maximum_measured_width_px": 322.969,
+      "maximum_estimated_width_px": 364.5
+    },
+    {
+      "concept_id": "battery_equivalent",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "cases": 14,
+      "maximum_measured_width_px": 312.949,
+      "maximum_estimated_width_px": 347.25
+    },
+    {
+      "concept_id": "battery_equivalent",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "cases": 14,
+      "maximum_measured_width_px": 347.329,
+      "maximum_estimated_width_px": 386.5
+    }
+  ]
+}

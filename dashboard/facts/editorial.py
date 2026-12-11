@@ -19,6 +19,13 @@ FACTORS = {
     "distance": "kwh_per_km",
     "quantity": "kwh_per_unit",
 }
+# A displayed quantity and its unit belong on the same line. All duration
+# forms must be covered, including singulars and the millisecond comparisons.
+_QUANTITY_UNITS = frozenset(
+    "kWh MWh Wh kW W km km/h kg m m³ Liter °C K % Uhr "
+    "Millisekunde Millisekunden Sekunde Sekunden Minute Minuten "
+    "Stunde Stunden Tag Tage Tagen Jahr Jahre Jahren".split()
+)
 PREVIEW_COUNTS = ContextVar("preview_counts", default=None)
 
 
@@ -223,17 +230,12 @@ def wrap(text, limit):
         if char != " ":
             continue
         left, right = text[:index], text[index + 1 :]
+        if left[-1].isdigit() and right.split()[0].strip(".,;:!?") in _QUANTITY_UNITS:
+            continue
         a, b = text_width_px(left), text_width_px(right)
         if max(a, b) <= limit:
-            penalty = (
-                90
-                if left[-1].isdigit()
-                and right.split()[0].strip(".,")
-                in ("kWh", "W", "km", "%", "kg", "Minuten", "Stunden", "Uhr")
-                else 0
-            )
             choices.append(
-                (abs(a - b) + penalty - 40 * (left[-1] in ".,;:!?"), left, right)
+                (abs(a - b) - 40 * (left[-1] in ".,;:!?"), left, right)
             )
     return min(choices)[1:] if choices else None
 
