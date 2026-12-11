@@ -1,0 +1,2569 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-11",
+  "locale": "de-CH",
+  "pull_request": "https://github.com/Quizli/solar-display-e1002/pull/28",
+  "original_commit": "ed79911f648b0647b9db60325c42ea7ebffc3ed0",
+  "catalogue_path": "dashboard/facts/content/energy-catalog.json",
+  "original_catalogue_sha256": "686162852c5850c7aa8fd6699f63694d5a77aa5e70e1b01a70024f47178ab125",
+  "reviewed_catalogue_sha256": "2b781e630dc4395dd96f5d1d57699a149bc4aed3104a56d34b429521b3e8a905",
+  "indexing": "concept_number and variant_number are 1-based; variant_group uses the exact JSON field name.",
+  "scope": "Complete static editorial audit of every original regular and singular variant, recorded against the actual final catalogue text. Actual test execution and SVG evidence are documented separately in pr28-energy-review.md.",
+  "decision_policy": "An unchanged variant is explicitly accepted. Reasons apply to the individual variant; findings from another variant of the same concept are not copied as defects.",
+  "reference_period_note": "The candidate/renderer API supports heute and gestern. Every final template visibly names the chosen reference period; this statement does not assert that a particular production selection path chooses yesterday.",
+  "metadata_verification": {
+    "all_numerical_metadata_unchanged": true,
+    "ids_types_families_eligibility_thresholds_legacy_ids_and_variant_counts_unchanged": true,
+    "all_other_non_text_metadata_unchanged_except": [
+      {
+        "concept_id": "battery_equivalent",
+        "field": "basis",
+        "before": "Reference: nominal Fronius Reserva storage capacity approximately 15.8 kWh; energy equivalence only; not actual charge cycles or usable capacity.",
+        "after": "Reference energy: 15.795 kWh (approximately 15.8 kWh), comparable to the manufacturer-rated usable capacity of a Fronius Reserva 15.8. Fronius specifies 15.79 kWh usable and 16.71 kWh nominal energy. Pure energy equivalence; not actual charging, charge cycles or currently available capacity. Source: https://manuals.fronius.com/html/4204260564/en-US.html"
+      }
+    ],
+    "exception_reason": "Only battery_equivalent.basis is corrected: roughly 15.8 kWh is the reference energy close to manufacturer-rated usable capacity, not the 16.71 kWh nominal energy. The factor remains 15.795 kWh. Templates compare against an illustrative battery and do not claim actual charge cycles or currently available capacity.",
+    "exception_source": "https://manuals.fronius.com/html/4204260564/en-US.html"
+  },
+  "summary": {
+    "concepts": 76,
+    "variants": 190,
+    "regular_variants": 152,
+    "singular_variants": 38,
+    "changed_variants": 129,
+    "unchanged_accepted_variants": 61,
+    "original_variants_without_when": 100,
+    "final_variants_without_when": 0,
+    "original_templates_over_100_characters": 12,
+    "final_templates_over_100_characters": 7
+  },
+  "variants": [
+    {
+      "concept_number": 1,
+      "concept_id": "sewing_machine",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Der Solarstrom von {when} würde für rund {duration} an einer Nähmaschine reichen.",
+      "after": "Der Solarstrom von {when} würde für rund {duration} an einer Nähmaschine reichen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 1,
+      "concept_id": "sewing_machine",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit der Energie vom Dach liesse sich rund {duration} nähen. Da darf das Projekt etwas grösser sein.",
+      "after": "Die Nähmaschine könnte mit dem Solarstrom von {when} rund {duration} rattern.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Schlusssatz unnötig lang; kürzerer, bildhafter Laufzeitvergleich."
+      ]
+    },
+    {
+      "concept_number": 2,
+      "concept_id": "vacuum",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Solarernte könnte ein Staubsauger rund {duration} am Stück saugen.",
+      "after": "Mit der Solarernte von {when} könnte ein Staubsauger rund {duration} saugen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Am Stück suggeriert eine real ausgeführte lange Gerätesitzung; weggelassen."
+      ]
+    },
+    {
+      "concept_number": 2,
+      "concept_id": "vacuum",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Ein Staubsauger könnte mit der Solarernte von {when} rund {duration} laufen.",
+      "after": "Ein Staubsauger könnte mit der Solarernte von {when} rund {duration} laufen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 3,
+      "concept_id": "hair_dryer",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Das Dach hat {when} genug Energie für rund {duration} Föhnen geliefert.",
+      "after": "Das Dach hat {when} genug Energie für rund {duration} Föhnen geliefert.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 3,
+      "concept_id": "hair_dryer",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit dem Solarstrom von {when} könnte ein Föhn rund {duration} laufen.",
+      "after": "Mit dem Solarstrom von {when} könnte ein Föhn rund {duration} laufen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 4,
+      "concept_id": "iron",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Solarernte von {when} liesse sich rund {duration} bügeln.",
+      "after": "Mit der Solarernte von {when} liesse sich rund {duration} bügeln.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 4,
+      "concept_id": "iron",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Ein Bügelmarathon von rund {duration} wäre mit dem Strom vom Dach möglich.",
+      "after": "Ein Bügelmarathon von rund {duration} wäre mit der Solarernte von {when} möglich.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 5,
+      "concept_id": "washing_machine",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Das Dach hat {when} genug Strom für rund {count} Waschgänge geliefert.",
+      "after": "Das Dach hat {when} genug Strom für rund {count} Waschgänge geliefert.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 5,
+      "concept_id": "washing_machine",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit der Solarernte von {when} könnte die Waschmaschine rund {count} Ladungen waschen.",
+      "after": "Mit der Solarernte von {when} könnte die Waschmaschine rund {count} Ladungen waschen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 5,
+      "concept_id": "washing_machine",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Das Dach hat {when} genug Strom für rund {count} Waschgang geliefert.",
+      "after": "Das Dach hat {when} Energie für etwa einen Waschgang geliefert.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Singular mit ausgeschriebenem ein/eine/einen natürlicher und im Kasus eindeutig formuliert; die ursprüngliche Ziffernschreibweise ist nicht grundsätzlich falsch."
+      ]
+    },
+    {
+      "concept_number": 5,
+      "concept_id": "washing_machine",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Mit der Solarernte von {when} liesse sich etwa einmal Wäsche waschen.",
+      "after": "Mit der Solarernte von {when} liesse sich etwa einmal Wäsche waschen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 6,
+      "concept_id": "dishwasher",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Der Solarstrom von {when} reicht für rund {count} Spülgänge im Eco-Programm.",
+      "after": "Der Solarstrom von {when} reicht für rund {count} Spülgänge im Eco-Programm.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 6,
+      "concept_id": "dishwasher",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Rund {count} Ladungen Geschirr könnten mit dem Strom vom Dach sauber werden.",
+      "after": "Rund {count} Ladungen Geschirr könnten mit der Solarernte von {when} sauber werden.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 6,
+      "concept_id": "dishwasher",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Der Solarstrom von {when} reicht für rund {count} Spülgang im Eco-Programm.",
+      "after": "Der Solarstrom von {when} würde für etwa einen Spülgang im Eco-Programm reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Singular mit ausgeschriebenem ein/eine/einen natürlicher und im Kasus eindeutig formuliert; die ursprüngliche Ziffernschreibweise ist nicht grundsätzlich falsch."
+      ]
+    },
+    {
+      "concept_number": 6,
+      "concept_id": "dishwasher",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Eine Ladung Geschirr könnte mit dem Strom vom Dach sauber werden.",
+      "after": "Eine Ladung Geschirr könnte mit der Solarernte von {when} sauber werden.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 7,
+      "concept_id": "dryer",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Solarernte von {when} liessen sich rund {count} Tumblerladungen trocknen.",
+      "after": "Mit der Solarernte von {when} liessen sich rund {count} Tumblerladungen trocknen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 7,
+      "concept_id": "dryer",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Rund {count} Mal könnte man mit der Energie vom Dach Wäsche trocknen.",
+      "after": "Die Solarernte von {when} würde für rund {count} Ladungen Wäsche im Tumbler reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 7,
+      "concept_id": "dryer",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Mit der Solarernte von {when} liesse sich rund {count} Tumblerladung trocknen.",
+      "after": "Mit der Solarernte von {when} liesse sich etwa eine Tumblerladung trocknen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Singular mit ausgeschriebenem ein/eine/einen natürlicher und im Kasus eindeutig formuliert; die ursprüngliche Ziffernschreibweise ist nicht grundsätzlich falsch."
+      ]
+    },
+    {
+      "concept_number": 7,
+      "concept_id": "dryer",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Genug Sonnenenergie, um etwa einmal Wäsche zu trocknen.",
+      "after": "Der Solarstrom von {when} würde reichen, um etwa einmal Wäsche zu trocknen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 8,
+      "concept_id": "fridge",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein Kühlschrank käme mit dem Solarstrom von {when} rund {count} Tage aus.",
+      "after": "Ein Kühlschrank käme mit dem Solarstrom von {when} rund {count} Tage aus.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 8,
+      "concept_id": "fridge",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Solarernte von {when} könnte den Inhalt eines Kühlschranks rund {count} Tage kühl halten.",
+      "after": "Die Solarernte von {when} könnte einen Kühlschrank rund {count} Tage versorgen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Unnötig umständlicher Bezug auf den Kühlschrankinhalt verkürzt."
+      ]
+    },
+    {
+      "concept_number": 8,
+      "concept_id": "fridge",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Ein Kühlschrank käme mit dem Solarstrom von {when} rund {count} Tag aus.",
+      "after": "Ein Kühlschrank käme mit dem Solarstrom von {when} etwa einen Tag aus.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Singular mit ausgeschriebenem ein/eine/einen natürlicher und im Kasus eindeutig formuliert; die ursprüngliche Ziffernschreibweise ist nicht grundsätzlich falsch."
+      ]
+    },
+    {
+      "concept_number": 8,
+      "concept_id": "fridge",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Die Solarernte von {when} könnte einen Kühlschrank etwa einen Tag lang versorgen.",
+      "after": "Die Solarernte von {when} könnte einen Kühlschrank etwa einen Tag lang versorgen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 9,
+      "concept_id": "fan",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Energie vom Dach könnte ein Ventilator rund {duration} frischen Wind machen.",
+      "after": "Mit der Solarernte von {when} könnte ein Ventilator rund {duration} für Wind sorgen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Ventilator bewegt vorhandene Luft; für Wind sorgen ist genauer als frischen Wind machen."
+      ]
+    },
+    {
+      "concept_number": 9,
+      "concept_id": "fan",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Solarernte von {when} reicht für rund {duration} mit laufendem Ventilator.",
+      "after": "Die Solarernte von {when} würde einen Ventilator rund {duration} antreiben.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Mit laufendem Ventilator ist schwerfällig; direkter Bezug auf Betriebszeit."
+      ]
+    },
+    {
+      "concept_number": 10,
+      "concept_id": "electric_blanket",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Eine Heizdecke könnte mit der Solarernte von {when} rund {duration} wärmen.",
+      "after": "Eine Heizdecke könnte mit der Solarernte von {when} rund {duration} wärmen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 10,
+      "concept_id": "electric_blanket",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Unter einer Heizdecke könnte man sich mit der Solarernte rund {duration} lang wärmen.",
+      "after": "Der Solarstrom von {when} würde eine Heizdecke rund {duration} warm halten.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 11,
+      "concept_id": "espresso",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Der Solarstrom von {when} reicht für rund {count} Espressi. Da dürfte niemand müde bleiben.",
+      "after": "Kaffeepause mit Sonnenkraft: Die Ernte von {when} würde für rund {count} Espressi reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Pauschale Wirkung gegen Müdigkeit gestrichen; kurzer Alltagsbezug bleibt."
+      ]
+    },
+    {
+      "concept_number": 11,
+      "concept_id": "espresso",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit der Energie vom Dach liessen sich rund {count} Espressi zubereiten.",
+      "after": "Mit der Solarernte von {when} liessen sich rund {count} Espressi zubereiten.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 11,
+      "concept_id": "espresso",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Der Solarstrom von {when} reicht für rund {count} Espresso.",
+      "after": "Die Solarernte von {when} würde für etwa einen Espresso reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Singular mit ausgeschriebenem ein/eine/einen natürlicher und im Kasus eindeutig formuliert; die ursprüngliche Ziffernschreibweise ist nicht grundsätzlich falsch."
+      ]
+    },
+    {
+      "concept_number": 11,
+      "concept_id": "espresso",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Mit der Energie vom Dach liesse sich etwa ein Espresso zubereiten.",
+      "after": "Mit dem Solarstrom von {when} liesse sich etwa ein Espresso zubereiten.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 12,
+      "concept_id": "kettle",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit dem Solarstrom von {when} liessen sich rund {count} Liter Wasser zum Kochen bringen.",
+      "after": "Mit dem Solarstrom von {when} liessen sich rund {count} Liter Wasser zum Kochen bringen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 12,
+      "concept_id": "kettle",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Solarernte reicht für rund {count} Liter kochendes Wasser.",
+      "after": "Die Solarernte von {when} würde reichen, um rund {count} Liter Wasser aufzukochen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 12,
+      "concept_id": "kettle",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Mit dem Solarstrom von {when} liesse sich rund {count} Liter Wasser zum Kochen bringen.",
+      "after": "Mit dem Solarstrom von {when} liesse sich etwa ein Liter Wasser zum Kochen bringen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Singular mit ausgeschriebenem ein/eine/einen natürlicher und im Kasus eindeutig formuliert; die ursprüngliche Ziffernschreibweise ist nicht grundsätzlich falsch."
+      ]
+    },
+    {
+      "concept_number": 12,
+      "concept_id": "kettle",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Die Solarernte reicht, um etwa einen Liter Wasser aufzukochen.",
+      "after": "Die Solarernte von {when} würde reichen, um etwa einen Liter Wasser aufzukochen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 13,
+      "concept_id": "toast",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Energie vom Dach liessen sich rund {count} Scheiben Toast rösten.",
+      "after": "Mit der Solarernte von {when} liessen sich rund {count} Scheiben Toast rösten.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 13,
+      "concept_id": "toast",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Das Dach hat {when} Strom für rund {count} knusprige Toastscheiben geliefert.",
+      "after": "Das Dach hat {when} Strom für rund {count} knusprige Toastscheiben geliefert.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 13,
+      "concept_id": "toast",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Mit der Energie vom Dach liesse sich rund {count} Scheibe Toast rösten.",
+      "after": "Mit der Solarernte von {when} liesse sich etwa eine Scheibe Toast rösten.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Singular mit ausgeschriebenem ein/eine/einen natürlicher und im Kasus eindeutig formuliert; die ursprüngliche Ziffernschreibweise ist nicht grundsätzlich falsch."
+      ]
+    },
+    {
+      "concept_number": 13,
+      "concept_id": "toast",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Genug Solarstrom für ungefähr eine Scheibe knusprigen Toast.",
+      "after": "Das Dach hat {when} Strom für etwa eine knusprige Toastscheibe geliefert.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Unnatürliche Nominalgruppe eine Scheibe knusprigen Toast durch eine knusprige Toastscheibe ersetzt."
+      ]
+    },
+    {
+      "concept_number": 14,
+      "concept_id": "raclette",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Das Dach hat {when} genug Strom für rund {count} Racletteportionen geliefert.",
+      "after": "Das Dach hat {when} genug Strom für rund {count} Racletteportionen geliefert.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 14,
+      "concept_id": "raclette",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit der Solarernte von {when} könnte man rund {count} Portionen Raclette zubereiten.",
+      "after": "Mit der Solarernte von {when} könnte man rund {count} Portionen Raclette zubereiten.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 14,
+      "concept_id": "raclette",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Das Dach hat {when} genug Strom für rund {count} Racletteportion geliefert.",
+      "after": "Das Dach hat {when} Energie für etwa eine Racletteportion geliefert.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Singular mit ausgeschriebenem ein/eine/einen natürlicher und im Kasus eindeutig formuliert; die ursprüngliche Ziffernschreibweise ist nicht grundsätzlich falsch."
+      ]
+    },
+    {
+      "concept_number": 14,
+      "concept_id": "raclette",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Mit der Solarernte von {when} liesse sich etwa eine Portion Raclette zubereiten.",
+      "after": "Mit der Solarernte von {when} liesse sich etwa eine Portion Raclette zubereiten.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 15,
+      "concept_id": "soup",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit dem Solarstrom von {when} liessen sich rund {count} Suppenportionen aufwärmen.",
+      "after": "Mit dem Solarstrom von {when} liessen sich rund {count} Suppenportionen aufwärmen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 15,
+      "concept_id": "soup",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Das Dach liefert die Energie für rund {count} warme Portionen Suppe.",
+      "after": "Rund {count} Portionen Suppe liessen sich mit der Solarernte von {when} aufwärmen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 15,
+      "concept_id": "soup",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Mit dem Solarstrom von {when} liesse sich rund {count} Suppenportion aufwärmen.",
+      "after": "Mit dem Solarstrom von {when} liesse sich etwa eine Suppenportion aufwärmen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Singular mit ausgeschriebenem ein/eine/einen natürlicher und im Kasus eindeutig formuliert; die ursprüngliche Ziffernschreibweise ist nicht grundsätzlich falsch."
+      ]
+    },
+    {
+      "concept_number": 15,
+      "concept_id": "soup",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Das Dach liefert die Energie für etwa eine warme Portion Suppe.",
+      "after": "Eine Portion Suppe könnte mit der Solarernte von {when} warm werden.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 16,
+      "concept_id": "oven_pizza",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Solarernte von {when} könnte der Backofen rund {count} Runden Pizza backen.",
+      "after": "Mit der Solarernte von {when} könnte der Backofen rund {count} Mal Pizza backen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Kürzere beziehungsweise natürlichere Satzform; Bedeutung und Berechnungsbasis bleiben gleich."
+      ]
+    },
+    {
+      "concept_number": 16,
+      "concept_id": "oven_pizza",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Rund {count} Backrunden Pizza wären mit dem Strom vom Dach möglich.",
+      "after": "Rund {count} Ofengänge für Pizza wären mit der Solarernte von {when} möglich.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 16,
+      "concept_id": "oven_pizza",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Mit der Solarernte von {when} könnte der Backofen etwa eine Runde Pizza backen.",
+      "after": "Mit der Solarernte von {when} könnte der Backofen etwa einmal Pizza backen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Kürzere beziehungsweise natürlichere Satzform; Bedeutung und Berechnungsbasis bleiben gleich."
+      ]
+    },
+    {
+      "concept_number": 16,
+      "concept_id": "oven_pizza",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Eine Runde Pizza aus dem Backofen wäre mit dem Strom vom Dach möglich.",
+      "after": "Ein Ofengang für Pizza wäre mit der Solarernte von {when} möglich.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 17,
+      "concept_id": "popcorn_machine",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Eine Popcornmaschine könnte mit dem Strom vom Dach rund {duration} aufheizen.",
+      "after": "Eine Popcornmaschine könnte mit der Solarernte von {when} rund {duration} heizen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Aufheizen bezeichnet die Aufwärmphase, der Faktor modelliert konstante Leistungsaufnahme; heizen bezeichnet die passende Tätigkeit."
+      ]
+    },
+    {
+      "concept_number": 17,
+      "concept_id": "popcorn_machine",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Kinoabend? Die Solarernte von {when} reicht für rund {duration} Heizzeit einer Popcornmaschine.",
+      "after": "Kinoabend: Der Solarstrom von {when} würde eine Popcornmaschine rund {duration} betreiben.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Heizzeit einer Popcornmaschine verkürzt; hypothetische Betriebszeit ausdrücklich formuliert."
+      ]
+    },
+    {
+      "concept_number": 18,
+      "concept_id": "mixer",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Energie vom Dach könnte ein Küchenmixer rund {duration} mixen.",
+      "after": "Mit der Solarernte von {when} könnte ein Küchenmixer rund {duration} mixen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 18,
+      "concept_id": "mixer",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Der Küchenmixer hätte mit der Solarernte rund {duration} zu tun.",
+      "after": "Der Küchenmixer hätte mit dem Solarstrom von {when} rund {duration} zu tun.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 19,
+      "concept_id": "waffle_iron",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Waffelmarathon: Mit dem Solarstrom von {when} könnte ein Waffeleisen rund {duration} heizen.",
+      "after": "Waffelmarathon: Mit dem Solarstrom von {when} könnte ein Waffeleisen rund {duration} heizen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 19,
+      "concept_id": "waffle_iron",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Rund {duration} könnte ein Waffeleisen mit der Energie vom Dach heizen.",
+      "after": "Rund {duration} könnte ein Waffeleisen mit der Solarernte von {when} heizen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 20,
+      "concept_id": "ice_cubes",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Solarernte von {when} liessen sich rund {count} kleine Eiswürfel herstellen.",
+      "after": "Mit der Solarernte von {when} liessen sich rund {count} kleine Eiswürfel herstellen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 20,
+      "concept_id": "ice_cubes",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Aus Sonnenenergie wird Eis: genug Strom für rund {count} Eiswürfel.",
+      "after": "Die Solarernte von {when} würde für rund {count} kleine Eiswürfel reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Kleine Würfel ist die Bezugsannahme. Energie wird Eis könnte als materielle Umwandlung missverstanden werden; klarer Energievergleich."
+      ]
+    },
+    {
+      "concept_number": 20,
+      "concept_id": "ice_cubes",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Mit der Solarernte von {when} liesse sich rund {count} kleiner Eiswürfel herstellen.",
+      "after": "Mit der Solarernte von {when} liesse sich etwa ein kleiner Eiswürfel herstellen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Singular mit ausgeschriebenem ein/eine/einen natürlicher und im Kasus eindeutig formuliert; die ursprüngliche Ziffernschreibweise ist nicht grundsätzlich falsch."
+      ]
+    },
+    {
+      "concept_number": 20,
+      "concept_id": "ice_cubes",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Aus Sonnenenergie wird Eis: genug Strom für etwa einen Eiswürfel.",
+      "after": "Sonne fürs Eisfach: Der Strom von {when} würde für etwa einen kleinen Eiswürfel reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Kleiner Würfel und hypothetischer Energiebedarf ausdrücklich benannt; kein Bild einer Energie-zu-Materie-Umwandlung."
+      ]
+    },
+    {
+      "concept_number": 21,
+      "concept_id": "phone_charge",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Der Solarstrom von {when} reicht für rund {count} Smartphone-Ladungen.",
+      "after": "Der Solarstrom von {when} reicht für rund {count} Smartphone-Ladungen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 21,
+      "concept_id": "phone_charge",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Ein Smartphone liesse sich mit der Solarernte rund {count} Mal aufladen.",
+      "after": "Ein Smartphone liesse sich mit der Solarernte von {when} rund {count} Mal aufladen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 21,
+      "concept_id": "phone_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Der Solarstrom von {when} reicht für rund {count} Smartphone-Ladung.",
+      "after": "Der Solarstrom von {when} würde für etwa eine Smartphone-Ladung reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Singular mit ausgeschriebenem ein/eine/einen natürlicher und im Kasus eindeutig formuliert; die ursprüngliche Ziffernschreibweise ist nicht grundsätzlich falsch."
+      ]
+    },
+    {
+      "concept_number": 21,
+      "concept_id": "phone_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Ein Smartphone liesse sich mit der Solarernte etwa einmal aufladen.",
+      "after": "Ein Smartphone liesse sich mit der Solarernte von {when} etwa einmal aufladen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 22,
+      "concept_id": "tablet_charge",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit dem Strom vom Dach liesse sich ein Tablet rund {count} Mal aufladen.",
+      "after": "Mit dem Solarstrom von {when} liesse sich ein Tablet rund {count} Mal aufladen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 22,
+      "concept_id": "tablet_charge",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Genug Sonnenenergie für rund {count} Tablet-Ladungen.",
+      "after": "Die Solarernte von {when} würde für rund {count} Tablet-Ladungen reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 22,
+      "concept_id": "tablet_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Mit dem Strom vom Dach liesse sich ein Tablet etwa einmal aufladen.",
+      "after": "Mit dem Solarstrom von {when} liesse sich ein Tablet etwa einmal aufladen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 22,
+      "concept_id": "tablet_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Genug Sonnenenergie für rund {count} Tablet-Ladung.",
+      "after": "Die Solarernte von {when} würde für etwa eine Tablet-Ladung reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Singular mit ausgeschriebenem ein/eine/einen natürlicher und im Kasus eindeutig formuliert; die ursprüngliche Ziffernschreibweise ist nicht grundsätzlich falsch."
+      ]
+    },
+    {
+      "concept_number": 23,
+      "concept_id": "laptop",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein Laptop könnte mit der Solarernte von {when} rund {duration} laufen.",
+      "after": "Ein Laptop könnte mit der Solarernte von {when} rund {duration} laufen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 23,
+      "concept_id": "laptop",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Solarernte würde für rund {duration} Betrieb eines Laptops ausreichen.",
+      "after": "Die Solarernte von {when} würde einen Laptop rund {duration} mit Strom versorgen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 24,
+      "concept_id": "wifi_router",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein WLAN-Router könnte mit dem Solarstrom von {when} rund {duration} online bleiben.",
+      "after": "Ein WLAN-Router könnte mit dem Solarstrom von {when} rund {duration} online bleiben.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 24,
+      "concept_id": "wifi_router",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Das Dach hat {when} genug Energie für rund {duration} WLAN geliefert.",
+      "after": "Das Dach hat {when} genug Energie für rund {duration} WLAN geliefert.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 25,
+      "concept_id": "gaming_pc",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Solarernte von {when} könnte ein Gaming-PC rund {duration} laufen.",
+      "after": "Mit der Solarernte von {when} könnte ein Gaming-PC rund {duration} laufen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 25,
+      "concept_id": "gaming_pc",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Ein Gaming-PC hätte mit dem Strom vom Dach rund {duration} Betriebszeit.",
+      "after": "Ein Gaming-PC hätte mit der Solarernte von {when} rund {duration} Betriebszeit.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 26,
+      "concept_id": "small_computer",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein sparsamer Mini-PC könnte mit dem Solarstrom von {when} rund {duration} rechnen.",
+      "after": "Ein sparsamer Mini-PC könnte mit dem Solarstrom von {when} rund {duration} rechnen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 26,
+      "concept_id": "small_computer",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit der Solarernte liesse sich ein kleiner Computer rund {duration} betreiben.",
+      "after": "Mit der Solarernte von {when} liesse sich ein kleiner Computer rund {duration} betreiben.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 27,
+      "concept_id": "ereader_charge",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Die Energie vom Dach reicht für rund {count} Ladungen eines E-Readers.",
+      "after": "Die Solarernte von {when} würde für rund {count} Ladungen eines E-Readers reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 27,
+      "concept_id": "ereader_charge",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit dem Solarstrom von {when} liesse sich ein E-Reader rund {count} Mal aufladen.",
+      "after": "Mit dem Solarstrom von {when} liesse sich ein E-Reader rund {count} Mal aufladen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 27,
+      "concept_id": "ereader_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Die Energie vom Dach reicht für rund {count} Ladung eines E-Readers.",
+      "after": "Die Solarernte von {when} würde für etwa eine Ladung eines E-Readers reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Singular mit ausgeschriebenem ein/eine/einen natürlicher und im Kasus eindeutig formuliert; die ursprüngliche Ziffernschreibweise ist nicht grundsätzlich falsch."
+      ]
+    },
+    {
+      "concept_number": 27,
+      "concept_id": "ereader_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Mit dem Solarstrom von {when} liesse sich ein E-Reader etwa einmal aufladen.",
+      "after": "Mit dem Solarstrom von {when} liesse sich ein E-Reader etwa einmal aufladen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 28,
+      "concept_id": "powerbank_charge",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Der Solarstrom von {when} reicht für rund {count} Powerbank-Ladungen.",
+      "after": "Der Solarstrom von {when} reicht für rund {count} Powerbank-Ladungen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 28,
+      "concept_id": "powerbank_charge",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit der Solarernte liessen sich rund {count} typische Powerbanks aufladen.",
+      "after": "Mit der Solarernte von {when} liesse sich eine Powerbank rund {count} Mal aufladen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Typische Powerbanks behauptet eine nicht belegte Standardgrösse; Wiederaufladungen einer exemplarischen Powerbank vermeiden diese Zusatzbehauptung."
+      ]
+    },
+    {
+      "concept_number": 28,
+      "concept_id": "powerbank_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Der Solarstrom von {when} reicht für rund {count} Powerbank-Ladung.",
+      "after": "Der Solarstrom von {when} würde für etwa eine Powerbank-Ladung reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Singular mit ausgeschriebenem ein/eine/einen natürlicher und im Kasus eindeutig formuliert; die ursprüngliche Ziffernschreibweise ist nicht grundsätzlich falsch."
+      ]
+    },
+    {
+      "concept_number": 28,
+      "concept_id": "powerbank_charge",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Mit der Solarernte liesse sich etwa eine typische Powerbank aufladen.",
+      "after": "Mit der Solarernte von {when} liesse sich eine Powerbank etwa einmal aufladen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Nicht belegte Standardgrösse typische weggelassen."
+      ]
+    },
+    {
+      "concept_number": 29,
+      "concept_id": "pc_workstation",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein Büro-PC könnte mit dem Strom vom Dach rund {duration} laufen.",
+      "after": "Ein Büro-PC könnte mit dem Solarstrom von {when} rund {duration} laufen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 29,
+      "concept_id": "pc_workstation",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Rund {duration} könnte ein Bürocomputer mit der Solarernte arbeiten.",
+      "after": "Rund {duration} könnte ein Bürocomputer mit der Solarernte von {when} arbeiten.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 30,
+      "concept_id": "radio",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein Radio könnte mit der Solarernte von {when} rund {duration} spielen.",
+      "after": "Ein Radio könnte mit der Solarernte von {when} rund {duration} spielen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 30,
+      "concept_id": "radio",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Rund {duration} Musik aus dem Radio, angetrieben von der Energie des Dachs.",
+      "after": "Mit der Solarernte von {when} gäbe es rund {duration} Musik aus dem Radio.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 31,
+      "concept_id": "disco_ball",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit dem Solarstrom von {when} könnte eine Discokugel rund {duration} kreisen.",
+      "after": "Mit dem Solarstrom von {when} könnte eine Discokugel rund {duration} kreisen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 31,
+      "concept_id": "disco_ball",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Solarernte reicht für eine Discokugel, die sich rund {duration} dreht.",
+      "after": "Die Solarernte von {when} würde eine Discokugel rund {duration} drehen lassen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 32,
+      "concept_id": "lava_lamp",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Eine Lavalampe könnte mit der Energie vom Dach rund {duration} blubbern.",
+      "after": "Eine Lavalampe könnte mit der Solarernte von {when} rund {duration} blubbern.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 32,
+      "concept_id": "lava_lamp",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit dem Solarstrom von {when} könnte eine Lavalampe rund {duration} leuchten.",
+      "after": "Mit dem Solarstrom von {when} könnte eine Lavalampe rund {duration} leuchten.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 33,
+      "concept_id": "pinball",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein Flipperautomat könnte mit der Solarernte von {when} rund {duration} laufen.",
+      "after": "Ein Flipperautomat könnte mit der Solarernte von {when} rund {duration} laufen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 33,
+      "concept_id": "pinball",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit dem Solarstrom von {when} wäre ein Flipper rund {duration} spielbereit.",
+      "after": "Mit dem Solarstrom von {when} wäre ein Flipper rund {duration} spielbereit.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 34,
+      "concept_id": "arcade",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit dem Strom vom Dach könnte ein Arcade-Automat rund {duration} laufen.",
+      "after": "Mit dem Solarstrom von {when} könnte ein Arcade-Automat rund {duration} laufen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 34,
+      "concept_id": "arcade",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Rund {duration} könnte ein Spielautomat mit der Solarernte in Betrieb sein.",
+      "after": "Rund {duration} könnte ein Spielautomat mit der Solarernte von {when} in Betrieb sein.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 35,
+      "concept_id": "projector",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Solarernte könnte ein Beamer rund {duration} lang Filme zeigen.",
+      "after": "Mit der Solarernte von {when} könnte ein Beamer rund {duration} lang Filme zeigen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 35,
+      "concept_id": "projector",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit der Energie vom Dach wären rund {duration} Kino auf der Leinwand möglich.",
+      "after": "Die Solarernte von {when} würde für rund {duration} Kino auf der Leinwand reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Wären rund {duration} Kino scheitert bei einer singularisch formatierten Dauer wie 1 Stunde. Die neue Formulierung stimmt unabhängig von der Einheit und dem Numerus."
+      ]
+    },
+    {
+      "concept_number": 36,
+      "concept_id": "model_railway",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Eine Modelleisenbahn könnte mit dem Solarstrom von {when} rund {duration} im Kreis fahren.",
+      "after": "Eine Modelleisenbahn könnte mit dem Solarstrom von {when} rund {duration} im Kreis fahren.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 36,
+      "concept_id": "model_railway",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Energie vom Dach reicht für rund {duration} Fahrt auf der Modelleisenbahn.",
+      "after": "Mit der Solarernte von {when} könnte eine Modelleisenbahn rund {duration} rollen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Fahrt auf der Modelleisenbahn kann eine Fahrt auf einem Personenmodell nahelegen; rollen beschreibt eindeutig das Modell."
+      ]
+    },
+    {
+      "concept_number": 37,
+      "concept_id": "game_table",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Solarernte von {when} könnte eine Lampe den Spieltisch rund {duration} beleuchten.",
+      "after": "Mit der Solarernte von {when} könnte eine Lampe den Spieltisch rund {duration} beleuchten.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 37,
+      "concept_id": "game_table",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Rund {duration} Licht für einen Spielabend wären mit der Solarernte möglich.",
+      "after": "Mit der Solarernte von {when} gäbe es rund {duration} Licht am Spieltisch.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 38,
+      "concept_id": "console_tv",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Energie vom Dach könnten Fernseher und Spielkonsole rund {duration} laufen.",
+      "after": "Mit der Solarernte von {when} könnten Fernseher und Spielkonsole rund {duration} laufen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 38,
+      "concept_id": "console_tv",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Der Solarstrom von {when} reicht für rund {duration} Konsolenspiel am Fernseher.",
+      "after": "Der Solarstrom von {when} reicht für rund {duration} Konsolenspiel am Fernseher.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 39,
+      "concept_id": "electric_piano",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein E-Piano könnte mit dem Solarstrom von {when} rund {duration} eingeschaltet bleiben.",
+      "after": "Ein E-Piano könnte mit dem Solarstrom von {when} rund {duration} eingeschaltet bleiben.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 39,
+      "concept_id": "electric_piano",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit der Energie vom Dach könnte man rund {duration} am E-Piano spielen.",
+      "after": "Der Solarstrom von {when} reicht für rund {duration} Musik am E-Piano.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 40,
+      "concept_id": "3d_printer",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein 3D-Drucker könnte mit der Solarernte von {when} rund {duration} drucken.",
+      "after": "Ein 3D-Drucker könnte mit der Solarernte von {when} rund {duration} drucken.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 40,
+      "concept_id": "3d_printer",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit dem Strom vom Dach wäre ein 3D-Drucker rund {duration} beschäftigt.",
+      "after": "Die Solarernte von {when} reicht für rund {duration} Druckzeit am 3D-Drucker.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 41,
+      "concept_id": "school_bell",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Energie vom Dach könnte eine Schulglocke rund {duration} läuten.",
+      "after": "Mit dem Solarstrom von {when} könnte eine Schulglocke rund {duration} läuten.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 41,
+      "concept_id": "school_bell",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Schulglocke könnte mit der Solarernte rund {duration} am Stück läuten. Zum Glück tut sie das nicht.",
+      "after": "Solarstrom von {when}: rund {duration} Dauerklingeln der Schulglocke. Lieber nicht!",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Längere Vorlage gekürzt; die Zeichenanzahl allein ersetzt keinen SVG-Breitennachweis."
+      ]
+    },
+    {
+      "concept_number": 42,
+      "concept_id": "aquarium_pump",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Eine kleine Aquarienpumpe könnte mit der Solarernte von {when} rund {duration} blubbern.",
+      "after": "Eine kleine Aquarienpumpe könnte mit dem Solarstrom von {when} rund {duration} laufen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Neutraler Pumpenbetrieb statt blubbern; Luft- und Wasserpumpe werden nicht vermischt."
+      ]
+    },
+    {
+      "concept_number": 42,
+      "concept_id": "aquarium_pump",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit der Energie vom Dach könnte eine kleine Aquarienpumpe rund {duration} Wasser bewegen.",
+      "after": "Die Solarernte von {when} reicht für rund {duration} Wasserzirkulation im Aquarium.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Wasserzirkulation beschreibt die bereits gemeinte Tätigkeit kürzer."
+      ]
+    },
+    {
+      "concept_number": 43,
+      "concept_id": "fairy_lights",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Eine LED-Lichterkette könnte mit der Energie vom Dach rund {duration} leuchten.",
+      "after": "Die Solarernte von {when} würde eine LED-Lichterkette rund {duration} leuchten lassen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Satzbau variiert; die einzelne LED-Lichterkette bleibt der Bezug."
+      ]
+    },
+    {
+      "concept_number": 43,
+      "concept_id": "fairy_lights",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Der Solarstrom von {when} reicht für rund {duration} festliche Lichter.",
+      "after": "Der Solarstrom von {when} reicht für rund {duration} Lichterglanz mit einer LED-Kette.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Die konkrete LED-Lichterkette ersetzt die unspezifischen festlichen Lichter."
+      ]
+    },
+    {
+      "concept_number": 44,
+      "concept_id": "led",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Eine LED-Lampe könnte mit der Solarernte von {when} rund {duration} leuchten.",
+      "after": "Eine LED-Lampe könnte mit der Solarernte von {when} rund {duration} leuchten.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 44,
+      "concept_id": "led",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Rund {duration} Licht könnte eine LED-Lampe aus der Solarernte machen.",
+      "after": "Mit dem Solarstrom von {when} könnte eine LED-Lampe rund {duration} Licht spenden.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 45,
+      "concept_id": "museum_spot",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Energie vom Dach könnte ein Museumsstrahler rund {duration} ein Kunstwerk beleuchten.",
+      "after": "Der Solarstrom von {when} würde einen Museumsstrahler rund {duration} leuchten lassen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Kürzere Formulierung mit ausdrücklich genanntem Museumsstrahler."
+      ]
+    },
+    {
+      "concept_number": 45,
+      "concept_id": "museum_spot",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Der Solarstrom von {when} reicht für rund {duration} mit einem Kunstwerk im Rampenlicht.",
+      "after": "Ein Museumsstrahler könnte mit der Solarernte von {when} rund {duration} Kunst beleuchten.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Schwerfällige Wendung mit einem Kunstwerk im Rampenlicht durch eine direkte Aussage ersetzt."
+      ]
+    },
+    {
+      "concept_number": 46,
+      "concept_id": "microscope",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein Mikroskop könnte mit dem Solarstrom von {when} rund {duration} betrieben werden.",
+      "after": "Ein Mikroskop könnte mit dem Solarstrom von {when} rund {duration} betrieben werden.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 46,
+      "concept_id": "microscope",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit der Energie vom Dach könnte ein Mikroskop rund {duration} eingeschaltet bleiben.",
+      "after": "Der Solarstrom von {when} reicht für rund {duration} Arbeit am Mikroskop.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 47,
+      "concept_id": "ebike",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit dem Solarstrom von {when} käme ein sparsames E-Bike rund {km} km weit.",
+      "after": "Mit dem Solarstrom von {when} käme ein sparsames E-Bike rund {km} km weit.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 47,
+      "concept_id": "ebike",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Das Dach hat {when} genug Strom für rund {km} km auf einem sparsamen E-Bike geliefert.",
+      "after": "Das Dach hat {when} genug Strom für rund {km} km auf einem sparsamen E-Bike geliefert.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 48,
+      "concept_id": "electric_car",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Genug Sonnenenergie für rund {km} km in einem sparsamen E-Auto.",
+      "after": "Der Solarstrom von {when} reicht für rund {km} km in einem sparsamen E-Auto.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 48,
+      "concept_id": "electric_car",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit der Solarernte von {when} käme ein sparsames Elektroauto rund {km} km weit.",
+      "after": "Mit der Solarernte von {when} käme ein sparsames Elektroauto rund {km} km weit.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 49,
+      "concept_id": "escooter",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Solarernte von {when} käme ein E-Trottinett rund {km} km weit.",
+      "after": "Mit der Solarernte von {when} käme ein E-Trottinett rund {km} km weit.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 49,
+      "concept_id": "escooter",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Solarernte würde für eine Fahrt von rund {km} km auf dem E-Trottinett reichen.",
+      "after": "Die Solarernte von {when} würde für rund {km} km Fahrt mit dem E-Trottinett reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 50,
+      "concept_id": "cargo_bike",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein E-Lastenvelo käme mit dem Solarstrom von {when} rund {km} km weit.",
+      "after": "Ein E-Lastenvelo käme mit dem Solarstrom von {when} rund {km} km weit.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 50,
+      "concept_id": "cargo_bike",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Das Dach hat {when} genug Energie für rund {km} km im E-Lastenvelo geliefert.",
+      "after": "Das Dach hat {when} genug Energie für rund {km} km mit einem E-Lastenvelo geliefert.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Natürliches mit einem E-Lastenvelo statt im E-Lastenvelo."
+      ]
+    },
+    {
+      "concept_number": 51,
+      "concept_id": "electric_bus",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein Elektrobus könnte mit der Solarernte von {when} rund {km} km fahren.",
+      "after": "Ein Elektrobus könnte mit der Solarernte von {when} rund {km} km fahren.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 51,
+      "concept_id": "electric_bus",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit dem Strom vom Dach läge die rechnerische Reichweite eines Elektrobusses bei rund {km} km.",
+      "after": "Mit dem Solarstrom von {when} könnte ein Elektrobus rund {km} km zurücklegen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Umständlichen Reichweitensatz gekürzt; der ganze Elektrobus bleibt Bezugsobjekt."
+      ]
+    },
+    {
+      "concept_number": 52,
+      "concept_id": "tram",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein Tram käme mit der Energie vom Dach rund {km} km weit.",
+      "after": "Ein Tram käme mit dem Solarstrom von {when} rund {km} km weit.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 52,
+      "concept_id": "tram",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Solarernte von {when} reicht für rund {km} km Tramfahrt.",
+      "after": "Die Solarernte von {when} würde ein ganzes Tram rund {km} km weit bringen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Ganzes Tram ausdrücklich genannt; kein individueller Fahrgastanteil gemeint."
+      ]
+    },
+    {
+      "concept_number": 53,
+      "concept_id": "lift_trip",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Der Solarstrom von {when} reicht für rund {count} kurze Liftfahrten.",
+      "after": "Der Solarstrom von {when} reicht für rund {count} kurze Liftfahrten.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 53,
+      "concept_id": "lift_trip",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit der Energie vom Dach könnte der Lift rund {count} kurze Fahrten machen.",
+      "after": "Mit der Solarernte von {when} könnte der Lift rund {count} kurze Fahrten machen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 53,
+      "concept_id": "lift_trip",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Der Solarstrom von {when} reicht für rund {count} kurze Liftfahrt.",
+      "after": "Der Solarstrom von {when} würde für etwa eine kurze Liftfahrt reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Singular ausgeschrieben und passend zum Satzbau formuliert."
+      ]
+    },
+    {
+      "concept_number": 53,
+      "concept_id": "lift_trip",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Mit der Energie vom Dach könnte der Lift etwa eine kurze Fahrt machen.",
+      "after": "Mit der Solarernte von {when} könnte der Lift etwa eine kurze Fahrt machen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 54,
+      "concept_id": "cycling_generator",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Für die Solarernte von {when} müsste man bei 125 W Generatorleistung rund {duration} in die Pedale treten.",
+      "after": "Ein Velogenerator müsste für den Solarstrom von {when} rund {duration} lang 125 W liefern.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "125 W ausdrücklich als erzeugte elektrische Leistung bezeichnet; keine Behauptung über den menschlichen Energieverbrauch.",
+        "Längere Vorlage gekürzt; die Zeichenanzahl allein ersetzt keinen SVG-Breitennachweis."
+      ]
+    },
+    {
+      "concept_number": 54,
+      "concept_id": "cycling_generator",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Rund {duration} am Velogenerator mit 125 W wären nötig, um so viel Strom zu erzeugen.",
+      "after": "Bei 125 W Stromerzeugung am Velo bräuchte es rund {duration} für die Solarernte von {when}.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Bräuchte es stimmt auch bei 1 Stunde; der ursprüngliche Plural wären war dann falsch. 125 W elektrische Erzeugung bleiben ausdrücklich genannt."
+      ]
+    },
+    {
+      "concept_number": 55,
+      "concept_id": "water_warm",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Energie vom Dach liessen sich theoretisch rund {quantity} Liter Wasser von 20 auf 40 °C erwärmen.",
+      "after": "Der Solarstrom von {when} könnte rund {quantity} Liter Wasser verlustfrei von 20 auf 40 °C erwärmen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "20 auf 40 °C und verlustfreier Idealfall ausdrücklich beibehalten.",
+        "Längere Vorlage gekürzt; die Zeichenanzahl allein ersetzt keinen SVG-Breitennachweis."
+      ]
+    },
+    {
+      "concept_number": 55,
+      "concept_id": "water_warm",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Der Solarstrom von {when} könnte ohne Verluste rund {quantity} Liter Wasser um 20 °C erwärmen.",
+      "after": "Der Solarstrom von {when} könnte ohne Verluste rund {quantity} Liter Wasser um 20 °C erwärmen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform.",
+        "Temperaturdifferenz und Verlustfreiheit sind bereits ausdrücklich genannt."
+      ]
+    },
+    {
+      "concept_number": 56,
+      "concept_id": "ice_melt",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Die Solarernte von {when} könnte theoretisch rund {quantity} kg Eis bei 0 °C schmelzen.",
+      "after": "Ohne Verluste könnte der Solarstrom von {when} rund {quantity} kg Eis bei 0 °C schmelzen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Verlustfreiheit statt des weniger genauen theoretisch; Eis bei 0 °C bleibt ausdrücklich genannt."
+      ]
+    },
+    {
+      "concept_number": 56,
+      "concept_id": "ice_melt",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Ohne Wärmeverluste reicht die Energie vom Dach für rund {quantity} kg schmelzendes Eis bei 0 °C.",
+      "after": "Für rund {quantity} kg Eis bei 0 °C reicht der Solarstrom von {when} zum Schmelzen, ohne Verluste.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Satz vereinfacht; Eis bei 0 °C und Verlustfreiheit erhalten."
+      ]
+    },
+    {
+      "concept_number": 57,
+      "concept_id": "lift_tonne",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Energie vom Dach liesse sich eine Tonne theoretisch rund {count} Mal 100 m hochheben.",
+      "after": "Ohne Verluste könnte die Solarernte von {when} eine Tonne rund {count} Mal 100 m anheben.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Verlustfreier Idealfall ausdrücklich benannt; Masse von einer Tonne und Hubhöhe von 100 m erhalten."
+      ]
+    },
+    {
+      "concept_number": 57,
+      "concept_id": "lift_tonne",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Ohne Verluste könnte eine Tonne mit der Solarernte rund {count} Mal um 100 m angehoben werden.",
+      "after": "Eine Tonne rund {count} Mal 100 m heben: Dafür reichte der Strom von {when}, ohne Verluste.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Kompakterer Satzbau; Masse von einer Tonne, 100 m Hubhöhe und Verlustfreiheit erhalten."
+      ]
+    },
+    {
+      "concept_number": 57,
+      "concept_id": "lift_tonne",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Mit der Energie vom Dach liesse sich eine Tonne theoretisch etwa einmal 100 m hochheben.",
+      "after": "Ohne Verluste könnte die Solarernte von {when} eine Tonne etwa einmal 100 m anheben.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Einmaliger Hub bleibt ausdrücklich erhalten; Verlustfreiheit präzisiert."
+      ]
+    },
+    {
+      "concept_number": 57,
+      "concept_id": "lift_tonne",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Ohne Verluste reicht die Solarernte für rund {count} Hub einer Tonne um 100 m.",
+      "after": "Eine Tonne etwa einmal 100 m heben: Dafür reichte der Strom von {when}, ohne Verluste.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Singular ausgeschrieben und passend zum Satzbau formuliert.",
+        "Etwa einmal statt der sperrigen Nominalform rund 1 Hub; Masse, Hubhöhe und Verlustfreiheit erhalten."
+      ]
+    },
+    {
+      "concept_number": 58,
+      "concept_id": "pump_water",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Eine Pumpe könnte mit der Solarernte rund {quantity} m³ Wasser 100 m hochpumpen (80 % Wirkungsgrad).",
+      "after": "Mit dem Solarstrom von {when}: rund {quantity} m³ Wasser 100 m hochpumpen, bei 80 % Wirkungsgrad.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Hubhöhe von 100 m und angenommener Wirkungsgrad von 80 % erhalten."
+      ]
+    },
+    {
+      "concept_number": 58,
+      "concept_id": "pump_water",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Genug Energie, um rund {quantity} m³ Wasser 100 m anzuheben, bei 80 % Pumpenwirkungsgrad.",
+      "after": "Mit 80 % Pumpenwirkungsgrad könnte der Strom von {when} rund {quantity} m³ Wasser 100 m hochheben.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "80 % ausdrücklich als Pumpenwirkungsgrad benannt; 100 m Hubhöhe erhalten."
+      ]
+    },
+    {
+      "concept_number": 59,
+      "concept_id": "goesgen",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Das AKW Gösgen würde bei Nennleistung für die Solarernte von {when} rund {duration} brauchen.",
+      "after": "Das AKW Gösgen würde bei Nennleistung für die Solarernte von {when} rund {duration} brauchen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 59,
+      "concept_id": "goesgen",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Was das Dach {when} produziert hat, entspräche rund {duration} Stromerzeugung des AKW Gösgen bei Nennleistung.",
+      "after": "Die Solarernte von {when} entspricht rund {duration} Strom aus dem AKW Gösgen bei Nennleistung.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Nach der SVG-Prüfung gekürzt: Zahl und Zeiteinheit (beispielsweise 89 Millisekunden) sollen zusammenbleiben. Mit geschütztem Zahl-Einheit-Umbruch würde die längere Vorlage bei 490 px auf die andere Variante ausweichen. Die kürzere Fassung erhält den Nennleistungsbezug und die gewünschte Variante."
+      ]
+    },
+    {
+      "concept_number": 60,
+      "concept_id": "lhc",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Der LHC samt Experimenten benötigt im Jahresmittel in rund {duration} so viel Energie wie die Solarernte von {when}.",
+      "after": "Die Solarernte von {when} entspricht rund {duration} LHC-Bedarf samt Experimenten und Diensten im Jahresmittel.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Allgemeine Dienste ergänzt, die zum bestehenden Verbrauchsfaktor gehören. Jahresmittel ausdrücklich erhalten.",
+        "Längere Vorlage gekürzt; die Zeichenanzahl allein ersetzt keinen SVG-Breitennachweis."
+      ]
+    },
+    {
+      "concept_number": 60,
+      "concept_id": "lhc",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Energie vom Dach entspricht rund {duration} Strombedarf des LHC samt Experimenten im Jahresmittel.",
+      "after": "Der Solarstrom von {when} reicht im Jahresmittel rund {duration} für LHC, Experimente und allgemeine Dienste.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Allgemeine Dienste ergänzt, die zum bestehenden Verbrauchsfaktor gehören. Jahresmittel ausdrücklich erhalten."
+      ]
+    },
+    {
+      "concept_number": 61,
+      "concept_id": "wind_turbine",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein grosses 3-MW-Windrad würde die Solarernte von {when} bei voller Leistung in rund {duration} erzeugen.",
+      "after": "Ein grosses 3-MW-Windrad würde die Solarernte von {when} bei voller Leistung in rund {duration} erzeugen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform.",
+        "Mehr als 100 Zeichen ist allein kein Fehler; SVG-Breite ist gesondert im tatsächlichen Renderer zu prüfen."
+      ]
+    },
+    {
+      "concept_number": 61,
+      "concept_id": "wind_turbine",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Was das Dach {when} geliefert hat, entspricht rund {duration} Volllast eines 3-MW-Windrads.",
+      "after": "Was das Dach {when} geliefert hat, entspricht rund {duration} Volllast eines 3-MW-Windrads.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 62,
+      "concept_id": "old_lightbulb",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Eine klassische 100-W-Glühbirne könnte mit der Solarernte rund {duration} leuchten.",
+      "after": "Eine 100-W-Glühbirne könnte mit dem Solarstrom von {when} rund {duration} leuchten.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Satz gekürzt; die exemplarischen 100 W bleiben sichtbar."
+      ]
+    },
+    {
+      "concept_number": 62,
+      "concept_id": "old_lightbulb",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit dem Strom vom Dach hätte eine alte 100-W-Glühbirne rund {duration} Licht geliefert.",
+      "after": "Die Solarernte von {when} würde für rund {duration} Licht aus einer alten 100-W-Glühbirne reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Hypothetischen Betrieb konsistent im Konjunktiv formuliert; 100 W bleiben sichtbar."
+      ]
+    },
+    {
+      "concept_number": 63,
+      "concept_id": "streetlamp",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Eine LED-Strassenlampe könnte mit der Solarernte von {when} rund {duration} leuchten.",
+      "after": "Eine LED-Strassenlampe könnte mit der Solarernte von {when} rund {duration} leuchten.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 63,
+      "concept_id": "streetlamp",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit der Energie vom Dach könnte eine LED-Strassenlampe rund {duration} brennen.",
+      "after": "Der Solarstrom von {when} reicht für rund {duration} Licht aus einer LED-Strassenlampe.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 64,
+      "concept_id": "traffic_signal",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Energie vom Dach könnte ein LED-Ampelsignal rund {duration} leuchten.",
+      "after": "Mit dem Solarstrom von {when} könnte ein LED-Ampelsignal rund {duration} leuchten.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 64,
+      "concept_id": "traffic_signal",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Solarernte von {when} reicht für rund {duration} an einem LED-Ampelsignal.",
+      "after": "Ein LED-Ampelsignal käme mit der Solarernte von {when} rund {duration} aus.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Unnatürliche Formulierung für eine Dauer an einem Signal durch eine vollständige Betriebsaussage ersetzt."
+      ]
+    },
+    {
+      "concept_number": 65,
+      "concept_id": "electric_toothbrush",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Eine elektrische Zahnbürste könnte mit der Energie vom Dach rund {duration} am Stück laufen.",
+      "after": "Mit dem Solarstrom von {when} könnte eine elektrische Zahnbürste rund {duration} laufen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Am Stück entfernt, damit lange Energieäquivalente nicht als sinnvoller realer Nonstop-Betrieb erscheinen."
+      ]
+    },
+    {
+      "concept_number": 65,
+      "concept_id": "electric_toothbrush",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Rechnerisch wäre mit der Solarernte rund {duration} elektrisches Zähneputzen möglich.",
+      "after": "Die Solarernte von {when} reicht rechnerisch für rund {duration} elektrisches Zähneputzen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 66,
+      "concept_id": "air_dancer",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit dem Solarstrom von {when} könnte eine Gebläsefigur rund {duration} tanzen.",
+      "after": "Mit dem Solarstrom von {when} könnte eine Gebläsefigur rund {duration} tanzen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 66,
+      "concept_id": "air_dancer",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Eine Gebläsefigur könnte mit der Energie vom Dach rund {duration} lang herumtanzen.",
+      "after": "Eine Gebläsefigur könnte mit der Solarernte von {when} rund {duration} herumtanzen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 67,
+      "concept_id": "snow_globe",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "In einer elektrischen Schneekugel könnte es mit der Solarernte rund {duration} schneien.",
+      "after": "Mit dem Solarstrom von {when} könnte es in einer elektrischen Schneekugel rund {duration} schneien.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 67,
+      "concept_id": "snow_globe",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Solarernte könnte in einer elektrischen Schneekugel rund {duration} künstlichen Schneefall erzeugen.",
+      "after": "Die Solarernte von {when} reicht für rund {duration} Schneegestöber in einer elektrischen Schneekugel.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Schwerfälligen künstlichen Schneefall erzeugen durch Schneegestöber ersetzt.",
+        "Längere Vorlage gekürzt; die Zeichenanzahl allein ersetzt keinen SVG-Breitennachweis."
+      ]
+    },
+    {
+      "concept_number": 68,
+      "concept_id": "clock",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Eine kleine elektrische Uhr könnte mit dem Solarstrom von {when} rund {duration} laufen.",
+      "after": "Eine kleine elektrische Uhr könnte mit dem Solarstrom von {when} rund {duration} laufen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 68,
+      "concept_id": "clock",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Energie vom Dach könnte eine elektrische Uhr rund {duration} antreiben.",
+      "after": "Die Solarernte von {when} könnte eine elektrische Uhr rund {duration} antreiben.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 69,
+      "concept_id": "electric_heater",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Mit der Solarernte von {when} könnte ein kleiner Heizlüfter rund {duration} heizen.",
+      "after": "Mit der Solarernte von {when} könnte ein kleiner Heizlüfter rund {duration} heizen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 69,
+      "concept_id": "electric_heater",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Mit dem Strom vom Dach wäre ein kleiner Heizlüfter rund {duration} im Einsatz.",
+      "after": "Die Solarernte von {when} reicht für rund {duration} Wärme vom kleinen Heizlüfter.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 70,
+      "concept_id": "elevator_motor",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein Liftmotor könnte mit der Solarernte von {when} rund {duration} unter Last laufen.",
+      "after": "Ein Liftmotor könnte mit der Solarernte von {when} rund {duration} unter Last laufen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 70,
+      "concept_id": "elevator_motor",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Solarernte würde für rund {duration} Betrieb eines kleinen Liftmotors reichen.",
+      "after": "Die Solarernte von {when} würde für rund {duration} Betrieb eines kleinen Liftmotors reichen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 71,
+      "concept_id": "robot_mower",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ein Mähroboter könnte mit der Solarernte von {when} rund {duration} den Rasen mähen.",
+      "after": "Ein Mähroboter könnte mit der Solarernte von {when} rund {duration} den Rasen mähen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform."
+      ]
+    },
+    {
+      "concept_number": 71,
+      "concept_id": "robot_mower",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Rund {duration} könnte ein Mähroboter mit dem Strom vom Dach seine Runden drehen.",
+      "after": "Mit der Solarernte von {when} könnte ein Mähroboter rund {duration} seine Runden drehen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 72,
+      "concept_id": "chocolate_energy",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Die Solarernte von {when} entspricht rein energetisch rund {quantity} kg Schokolade.",
+      "after": "Die Solarernte von {when} entspricht rein energetisch rund {quantity} kg Schokolade.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform.",
+        "Reiner Energieinhaltvergleich ist bereits klar; keine Umwandlung in Solarstrom behauptet."
+      ]
+    },
+    {
+      "concept_number": 72,
+      "concept_id": "chocolate_energy",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Rund {quantity} kg Schokolade enthalten etwa so viel Energie wie der Strom vom Dach.",
+      "after": "Rund {quantity} kg Schokolade enthalten etwa so viel Energie wie der Solarstrom von {when}.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 73,
+      "concept_id": "sprint_car",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Ohne Verluste könnte man mit der Solarernte ein 1-t-Auto rund {count} Mal von 0 auf 50 km/h beschleunigen.",
+      "after": "Ohne Verluste könnte die Solarernte von {when} ein 1-t-Auto rund {count} Mal von 0 auf 50 km/h bringen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Ideale mechanische Beschleunigung präzisiert; Masse, Zielgeschwindigkeit und Verlustfreiheit erhalten.",
+        "Längere Vorlage gekürzt; die Zeichenanzahl allein ersetzt keinen SVG-Breitennachweis."
+      ]
+    },
+    {
+      "concept_number": 73,
+      "concept_id": "sprint_car",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Genug Energie für theoretisch rund {count} Starts eines 1-t-Autos von 0 auf 50 km/h.",
+      "after": "Solarstrom von {when}: rund {count} Beschleunigungen eines 1-t-Autos von 0 auf 50 km/h, ohne Verluste.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Beschleunigungen statt ungenauer Starts; 1 t, 0 auf 50 km/h und Verlustfreiheit ausdrücklich genannt."
+      ]
+    },
+    {
+      "concept_number": 73,
+      "concept_id": "sprint_car",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Ohne Verluste könnte man mit der Solarernte ein 1-t-Auto etwa einmal von 0 auf 50 km/h beschleunigen.",
+      "after": "Ohne Verluste könnte die Solarernte von {when} ein 1-t-Auto etwa einmal von 0 auf 50 km/h bringen.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Einmalige ideale Beschleunigung erhalten; Masse, Zielgeschwindigkeit und Verlustfreiheit bleiben sichtbar.",
+        "Längere Vorlage gekürzt; die Zeichenanzahl allein ersetzt keinen SVG-Breitennachweis."
+      ]
+    },
+    {
+      "concept_number": 73,
+      "concept_id": "sprint_car",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Genug Energie für theoretisch rund {count} Start eines 1-t-Autos von 0 auf 50 km/h.",
+      "after": "Solarstrom von {when}: etwa eine Beschleunigung eines 1-t-Autos von 0 auf 50 km/h, ohne Verluste.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Singular ausgeschrieben und passend zum Satzbau formuliert.",
+        "Etwa eine Beschleunigung statt rund 1 Start; 1 t, 0 auf 50 km/h und Verlustfreiheit ausdrücklich genannt."
+      ]
+    },
+    {
+      "concept_number": 74,
+      "concept_id": "lift_person_alps",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Die Energie vom Dach könnte eine 80-kg-Person theoretisch rund {count} Mal 2’800 Höhenmeter anheben.",
+      "after": "Die Solarernte von {when} könnte eine 80-kg-Person verlustfrei rund {count} Mal 2’800 m anheben.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Verlustfreie Hubarbeit ausdrücklich gemacht; 80 kg und 2’800 m erhalten."
+      ]
+    },
+    {
+      "concept_number": 74,
+      "concept_id": "lift_person_alps",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Ohne Verluste reicht die Solarernte für rund {count} Aufstiege einer 80-kg-Person um je 2’800 Höhenmeter.",
+      "after": "80 kg jeweils 2’800 m hochheben: mit dem Strom von {when} rund {count} Mal, ohne Verluste.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Hochheben statt Aufstiege verhindert eine Verwechslung mit körperlichem Energieaufwand beim Wandern; 80 kg, 2’800 m und Verlustfreiheit erhalten.",
+        "Längere Vorlage gekürzt; die Zeichenanzahl allein ersetzt keinen SVG-Breitennachweis."
+      ]
+    },
+    {
+      "concept_number": 74,
+      "concept_id": "lift_person_alps",
+      "variant_group": "singular_variants",
+      "variant_number": 1,
+      "before": "Die Energie vom Dach könnte eine 80-kg-Person theoretisch etwa einmal 2’800 Höhenmeter anheben.",
+      "after": "Die Solarernte von {when} könnte eine 80-kg-Person verlustfrei etwa einmal 2’800 m anheben.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Einmalige verlustfreie Hubarbeit mit 80 kg und 2’800 m ausdrücklich genannt."
+      ]
+    },
+    {
+      "concept_number": 74,
+      "concept_id": "lift_person_alps",
+      "variant_group": "singular_variants",
+      "variant_number": 2,
+      "before": "Ohne Verluste reicht die Solarernte für rund {count} Aufstieg einer 80-kg-Person um 2’800 Höhenmeter.",
+      "after": "80 kg etwa einmal 2’800 m hochheben: Dafür reichte der Solarstrom von {when}, ohne Verluste.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Singular ausgeschrieben und passend zum Satzbau formuliert.",
+        "Etwa einmal hochheben statt eines Aufstiegs; keine Behauptung über menschlichen Stoffwechselaufwand.",
+        "Längere Vorlage gekürzt; die Zeichenanzahl allein ersetzt keinen SVG-Breitennachweis."
+      ]
+    },
+    {
+      "concept_number": 75,
+      "concept_id": "drone",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Eine kleine Drohne könnte mit der Solarernte von {when} rechnerisch rund {duration} fliegen.",
+      "after": "Eine kleine Drohne könnte mit der Solarernte von {when} rechnerisch rund {duration} fliegen.",
+      "changed": false,
+      "decision": "accept_unchanged",
+      "reasons": [
+        "Unverändert akzeptiert: verständliches Schweizer Hochdeutsch, expliziter Zeitbezug und korrekte Satzform.",
+        "Rechnerisch kennzeichnet das Energieäquivalent; keine reale Nonstop-Flugdauer mit einem Akku behauptet."
+      ]
+    },
+    {
+      "concept_number": 75,
+      "concept_id": "drone",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Solarernte entspricht theoretisch rund {duration} Flugzeit einer kleinen Drohne.",
+      "after": "Die Solarernte von {when} entspricht theoretisch rund {duration} Flugzeit einer kleinen Drohne.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt."
+      ]
+    },
+    {
+      "concept_number": 76,
+      "concept_id": "battery_equivalent",
+      "variant_group": "variants",
+      "variant_number": 1,
+      "before": "Der Solarstrom von {when} entspricht energetisch rund {quantity} Füllungen unserer Hausbatterie.",
+      "after": "Die Solarernte von {when} entspricht rund dem {quantity}-Fachen von 15,8 kWh Speicherkapazität.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Unveränderlicher Mengenfaktor statt Füllungen vermeidet die falsche Pluralform bei 1,0. Reiner Vergleich mit 15,8 kWh, keine tatsächlichen Ladezyklen."
+      ]
+    },
+    {
+      "concept_number": 76,
+      "concept_id": "battery_equivalent",
+      "variant_group": "variants",
+      "variant_number": 2,
+      "before": "Die Solarernte entspricht rund {quantity} Batteriefüllungen gemessen an der Nennkapazität.",
+      "after": "Eine Hausbatterie mit 15,8 kWh als Massstab: Die Solarernte von {when} beträgt rund das {quantity}-Fache.",
+      "changed": true,
+      "decision": "replace",
+      "reasons": [
+        "Expliziten Heute-/Gestern-Bezug mit {when} ergänzt.",
+        "Hypothetische Hausbatterie mit 15,8 kWh ausdrücklich als Massstab gewählt. Keine Behauptung über die aktuell verfügbare Kapazität der eigenen Batterie; Nennkapazität und reale Ladevorgänge werden nicht gleichgesetzt."
+      ]
+    }
+  ]
+}

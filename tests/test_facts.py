@@ -231,7 +231,7 @@ class SelectionTest(unittest.TestCase):
         self.assertEqual(wrap("Ein Satz.", 490), ("Ein Satz.", ""))
         self.assertIsNone(wrap("M" * 46, 510))
         c = energy_candidate(ENERGY["washing_machine"], 0.5, 0.5)
-        self.assertIn("1 Waschgang", " ".join(render(c, "slot", 0)[1]))
+        self.assertIn("einen Waschgang", " ".join(render(c, "slot", 0)[1]))
 
     def test_history_handlers_and_denominators(self):
         day = date(2026, 7, 25)
